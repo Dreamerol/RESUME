@@ -251,14 +251,14 @@ Engineering team responsible for the platform’s algorithmic and functional cor
 - Conducted EDA, feature engineering, and preprocessing
 - Implemented regression, decision trees, and time series models
 
+
+
 ### 🌙 [𝗚𝗜𝗧𝗛𝗨𝗕 𝗔𝗨𝗧𝗢𝗠𝗔𝗧𝗜𝗢𝗡 & 𝗙𝗢𝗥𝗞 𝗦𝗬𝗡𝗖𝗛𝗥𝗢𝗡𝗜𝗭𝗔𝗧𝗜𝗢𝗡](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API
 
 - Developed a Python-powered application for automated GitHub fork management and synchronization
 - Implemented GitHub App authentication, repository discovery, and upstream synchronization workflows
 - Designed an interactive web dashboard and CLI for repository management and synchronization
 - Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
-
-https://github.com/Dreamerol/DREAMEROL-SYNC
 
 
 ### 💊 [𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧 𝗠𝗟](https://github.com/Dreamerol/PLACEBO-EFFECT-ML) · Python, Pandas, Matplotlib, NumPy
