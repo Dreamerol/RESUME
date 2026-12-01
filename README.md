@@ -253,7 +253,7 @@ Engineering team responsible for the platform’s algorithmic and functional cor
 
 
 
-### 🌙 [𝗚𝗜𝗧𝗛𝗨𝗕 𝗔𝗨𝗧𝗢𝗠𝗔𝗧𝗜𝗢𝗡 & 𝗦𝗬𝗡𝗖𝗛𝗥𝗢𝗡𝗜𝗭𝗔𝗧𝗜𝗢𝗡 𝗔𝗣𝗣](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API
+### 🌙 [𝗚𝗜𝗧𝗛𝗨𝗕 𝗔𝗨𝗧𝗢𝗠𝗔𝗧𝗜𝗢𝗡 & 𝗦𝗬𝗡𝗖 𝗔𝗣𝗣](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API
 
 - Developed a Python-powered application for automated GitHub fork management and synchronization
 - Implemented GitHub App authentication, repository discovery, and upstream synchronization workflows
