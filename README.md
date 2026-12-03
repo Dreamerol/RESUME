@@ -222,11 +222,6 @@ Engineering team responsible for the platform’s algorithmic and functional cor
 
 ## 🟢 [𝗙𝗘𝗔𝗧𝗨𝗥𝗘𝗗 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦](https://github.com/Dreamerol/PORTFOLIO)
 
-### 🧠 [𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗞𝗦](https://github.com/Dreamerol/NEURAL-NETWORKS) · Python, TensorFlow
-
-- Designed and evaluated neural networks achieving 90%+ accuracy
-- Implemented backpropagation and gradient descent from scratch
-- Applied ML to dynamic system modeling (SIR model, ODE simulations)
 
 ### 🎥 [𝗠𝗨𝗟𝗧𝗜-𝗖𝗔𝗠𝗘𝗥𝗔 𝗦𝗬𝗦𝗧𝗘𝗠](https://github.com/Dreamerol/MULTI-CAMERA-SYSTEM) · Python, PyTorch, OpenCV, NumPy
 
@@ -235,24 +230,34 @@ Engineering team responsible for the platform’s algorithmic and functional cor
 - Applied camera calibration, 3D coordinate reconstruction, and Euclidean distance estimation
 - Implemented multithreaded camera processing and event synchronization using Python concurrency primitives
 
+
+### 🧠 [𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗞𝗦](https://github.com/Dreamerol/NEURAL-NETWORKS) · Python, TensorFlow
+
+- Designed and evaluated neural networks achieving 90%+ accuracy
+- Implemented backpropagation and gradient descent from scratch
+- Applied ML to dynamic system modeling (SIR model, ODE simulations)
+
+
 ### 👁️ [𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡](https://github.com/Dreamerol/COMPUTER-VISION) · Python, OpenCV, PyTorch
 
 * Implemented image processing, Lucas–Kanade optical flow, segmentation, and motion tracking techniques
 * Developed CNN, U-Net, image classification, object detection, and depth estimation workflows
 * Explored 3D vision, camera geometry, attention mechanisms, and Vision Transformers
-
-### 🌙 [𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API
-
-- Developed a Python application for automated GitHub fork management and synchronization
-- Implemented GitHub App authentication, repository discovery, and upstream synchronization workflows
-- Designed an interactive web dashboard and CLI for repository management and synchronization
-- Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
+  
 
 ### 🟣 [𝗦𝗣𝗜𝗞𝗜𝗡𝗚 𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗦](https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY) · Python
 
 - Implemented Hodgkin–Huxley and Izhikevich neuron models to simulate neural dynamics and firing patterns
 - Developed spike encoding, decoding, and signal reconstruction using one-layer Spiking Neural Networks
 - Evaluated neuron firing behaviors using numerical simulation and Mean Squared Error (MSE)
+
+  
+### 🌙 [𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API
+
+- Developed a Python application for automated GitHub fork management and synchronization
+- Implemented GitHub App authentication, repository discovery, and upstream synchronization workflows
+- Designed an interactive web dashboard and CLI for repository management and synchronization
+- Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
 
 
 ### 💰 [𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥 𝗠𝗟](https://github.com/Dreamerol/PROFIT-PREDICTOR-ML) · Python, Scikit-learn, Pandas, NumPy
