@@ -178,7 +178,7 @@ Focused on Applied Machine Learning, Data Science, neural networks, predictive a
 
 ## 💼 PROFESSIONAL EXPERIENCE
 
-🐙 JUNIOR SOFTWARE DEVELOPER (INTERN) —  ZIGIWAVE, SOFIA | SEP 2025 – FEB 2026 <br>
+🐙 JUNIOR SOFTWARE DEVELOPER —  ZIGIWAVE, SOFIA | SEP 2025 – FEB 2026 <br>
     Core Algorithms & System Integration Team
 
 Engineering team responsible for the platform’s algorithmic and functional core, focusing on high-performance data transfer, transformation, and synchronization between independent systems using Clojure for scalable backend solutions.
