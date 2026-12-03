@@ -228,7 +228,12 @@ Engineering team responsible for the platform’s algorithmic and functional cor
 - Implemented backpropagation and gradient descent from scratch
 - Applied ML to dynamic system modeling (SIR model, ODE simulations)
 
-  
+### 🎥 [𝗠𝗨𝗟𝗧𝗜-𝗖𝗔𝗠𝗘𝗥𝗔 𝗦𝗬𝗦𝗧𝗘𝗠](https://github.com/Dreamerol/MULTI-CAMERA-SYSTEM) · Python, PyTorch, OpenCV, NumPy
+
+- Developed a concurrent multi-camera system for depth estimation, 3D reconstruction, and real-time proximity detection
+- Implemented U-Net depth prediction, feature tracking, and Lucas–Kanade / Farneback optical flow
+- Applied camera calibration, 3D coordinate reconstruction, and Euclidean distance estimation
+- Implemented multithreaded camera processing and event synchronization using Python concurrency primitives
 
 ### 👁️ [𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡](https://github.com/Dreamerol/COMPUTER-VISION) · Python, OpenCV, PyTorch
 
