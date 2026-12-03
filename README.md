@@ -267,13 +267,6 @@ Engineering team responsible for the platform’s algorithmic and functional cor
 - Implemented regression, decision trees, and time series models
 
 
-### 💊 [𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧 𝗠𝗟](https://github.com/Dreamerol/PLACEBO-EFFECT-ML) · Python, Pandas, Matplotlib, NumPy
-
-- Performed exploratory and statistical analysis on 5,000+ clinical records
-- Conducted hypothesis testing (p < 0.05) and correlation analysis
-- Built preprocessing pipelines and visualization workflows
-
-
 ### 📦 [𝗗𝗘𝗟𝗜𝗩𝗘𝗥𝗬 𝗗𝗔𝗧𝗔 𝗦𝗤𝗟 𝗦𝗬𝗦𝗧𝗘𝗠](https://github.com/Dreamerol/DELIVERY-DATA-SQL-SYSTEM) · SQL
 
 - Designed normalized relational database schema
@@ -287,14 +280,6 @@ Engineering team responsible for the platform’s algorithmic and functional cor
 - Implemented modular service communication layer for distributed systems
 - Focused on scalable backend design and maintainable system structure
 - Worked with event-driven and data synchronization workflows
-
-
-### 🌐 [𝗦𝗢𝗙𝗧𝗪𝗔𝗥𝗘 𝗣𝗢𝗥𝗧𝗙𝗢𝗟𝗜𝗢](https://github.com/Dreamerol/PORTFOLIO) · HTML, CSS, JavaScript
-
-- Built a responsive portfolio showcasing projects and technical work
-- Designed modular UI components with interactive navigation
-- Centralized projects, skills, and professional profiles
-
 
 
 <br>
