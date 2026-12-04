@@ -262,6 +262,16 @@ Engineering team responsible for the platform’s algorithmic and functional cor
 - Presented hands-on implementations, experiments, and technical projects developed across all three AI domains
 Built a responsive HTML, CSS, and JavaScript website for AI research, implementations, and software projects.
 
+
+
+### 🌙 [𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API
+
+- Developed a Python application for automated GitHub fork management and synchronization
+- Implemented GitHub App authentication, repository discovery, and upstream synchronization workflows
+- Designed an interactive web dashboard and CLI for repository management and synchronization
+- Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
+
+  
   
 ### 💰 [𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥 𝗠𝗟](https://github.com/Dreamerol/PROFIT-PREDICTOR-ML) · Python, Scikit-learn, Pandas, NumPy
 
@@ -270,13 +280,6 @@ Built a responsive HTML, CSS, and JavaScript website for AI research, implementa
 - Implemented regression, decision trees, and time series models
 
   
-
-### 🌙 [𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API
-
-- Developed a Python application for automated GitHub fork management and synchronization
-- Implemented GitHub App authentication, repository discovery, and upstream synchronization workflows
-- Designed an interactive web dashboard and CLI for repository management and synchronization
-- Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
 
 
 ### 🟢 [𝗝𝗔𝗩𝗔 • 𝗖𝗟𝗢𝗝𝗨𝗥𝗘 • 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 𝗦𝗬𝗦𝗧𝗘𝗠𝗦 & 𝗔𝗣𝗜𝘀](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM)
