@@ -538,24 +538,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-
-
-
-
-
-<br><br><br><br>
-
-
-
-
-
-
-
-
-
-
-
-
 <h2 align="center">⭐ Explore repos & star what you find interesting</h2>
 
 
@@ -589,7 +571,11 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
-<br><br><br><br>
+
+
+
+
+<br><br><br>
 
 
 
@@ -613,7 +599,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
-<br><br><br><br>
+<br><br><br>
 
 
 
