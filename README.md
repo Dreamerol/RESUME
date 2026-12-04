@@ -355,31 +355,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-
-
-
-<div align="center">
-
-<h1>
-📹 <a href="https://github.com/Dreamerol/MULTI-CAMERA-SYSTEM" target="_blank" style="text-decoration:none;">𝗠𝗨𝗟𝗧𝗜-𝗖𝗔𝗠𝗘𝗥𝗔 𝗦𝗬𝗦𝗧𝗘𝗠</a>
-</h1>
-
-
-</div>
-
-
-
-
-
-
-<br>
-
-
-
-
-
-
-
 <div align="center">
 
 <a href="https://github.com/Dreamerol/MULTI-CAMERA-SYSTEM">
@@ -405,35 +380,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 <br><br><br><br><br>
-
-
-
-
-
-
-
-
-
-
-<div align="center">
-
-<h1>
-⚛️  <a
-  href="https://github.com/Dreamerol/AI-STUDIO"
-  title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia">𝗔𝗜 𝗦𝗧𝗨𝗗𝗜𝗢</h1>
-
-</div>
-
-
-
-
-
-
-
-
-<br>
-
-
 
 
 
