@@ -260,7 +260,7 @@ Engineering team responsible for the platform’s algorithmic and functional cor
 
 - Developed a platform featuring personal AI projects across Computer Vision, Neural Networks and Applied AI / ML
 - Presented hands-on implementations, experiments, and technical projects developed across all three AI domains
-Built a responsive HTML, CSS, and JavaScript website for AI research, implementations, and software projects.
+- Built a responsive HTML, CSS, and JavaScript website for AI research, implementations, and software projects.
 
 
 
