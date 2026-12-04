@@ -256,6 +256,14 @@ Engineering team responsible for the platform’s algorithmic and functional cor
 - Evaluated neuron firing behaviors using numerical simulation and Mean Squared Error (MSE)
 
   
+### ⚛️ [𝗔𝗜 𝗦𝗧𝗨𝗗𝗜𝗢](https://github.com/Dreamerol/AI-STUDIO) · HTML, CSS, JavaScript, AI/ML
+
+- Developed a unified platform showcasing personal AI engineering projects across three core domains: Computer Vision, Neural Networks, and Applied AI / Machine Learning
+- Presented hands-on implementations, experiments, and technical projects developed across all three AI domains
+- Organized individual projects into a structured, interactive portfolio, highlighting practical work in computer vision, neural architectures, and applied machine learning
+- Built a responsive web experience using HTML, CSS, and JavaScript to bring together personal AI research, implementations, and software projects
+
+  
 ### 🌙 [𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API
 
 - Developed a Python application for automated GitHub fork management and synchronization
@@ -263,13 +271,6 @@ Engineering team responsible for the platform’s algorithmic and functional cor
 - Designed an interactive web dashboard and CLI for repository management and synchronization
 - Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
 
-
-### ⚛️ [𝗔𝗜 𝗦𝗧𝗨𝗗𝗜𝗢](https://github.com/Dreamerol/AI-STUDIO) · HTML, CSS, JavaScript, AI/ML
-
-- Developed a unified platform showcasing personal AI engineering projects across three core domains: Computer Vision, Neural Networks, and Applied AI / Machine Learning
-- Presented hands-on implementations, experiments, and technical projects developed across all three AI domains
-- Organized individual projects into a structured, interactive portfolio, highlighting practical work in computer vision, neural architectures, and applied machine learning
-- Built a responsive web experience using HTML, CSS, and JavaScript to bring together personal AI research, implementations, and software projects
 
 ### 💰 [𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥 𝗠𝗟](https://github.com/Dreamerol/PROFIT-PREDICTOR-ML) · Python, Scikit-learn, Pandas, NumPy
 
