@@ -264,6 +264,13 @@ Engineering team responsible for the platform’s algorithmic and functional cor
 - Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
 
 
+### ⚛️ [𝗔𝗜 𝗦𝗧𝗨𝗗𝗜𝗢](https://github.com/Dreamerol/AI-STUDIO) · HTML, CSS, JavaScript, AI
+
+- Developed an interactive AI-powered web application with a responsive user interface
+- Integrated AI capabilities into a browser-based application using modern web technologies
+- Designed modular frontend components and interactive user workflows
+- Implemented real-time user interaction and dynamic content rendering
+
 ### 💰 [𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥 𝗠𝗟](https://github.com/Dreamerol/PROFIT-PREDICTOR-ML) · Python, Scikit-learn, Pandas, NumPy
 
 - Built an end-to-end ML pipeline for profit forecasting and trend analysis
