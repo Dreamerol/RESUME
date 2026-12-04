@@ -347,7 +347,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-<br><br><br><br><br>
+<br><br><br><br>
 
 
 
@@ -412,7 +412,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-<br><br><br><br><br><br>
+<br><br><br><br><br>
 
 
 
@@ -471,7 +471,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-<br><br><br><br><br><br>
+<br><br><br><br><br>
 
 
 
@@ -533,7 +533,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-<br><br><br><br><br><br>
+<br><br><br><br><br>
 
 
 
@@ -590,6 +590,10 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
+
+
+
+
 <div align="center">
 
 <a href="https://github.com/Dreamerol">
@@ -601,6 +605,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 </a>
 
 </div>
+
 
 
 
