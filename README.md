@@ -256,15 +256,6 @@ Engineering team responsible for the platform’s algorithmic and functional cor
 * Explored 3D vision, camera geometry, attention mechanisms, and Vision Transformers
 
 
-  
-### ⚛️ [𝗔𝗜 𝗦𝗧𝗨𝗗𝗜𝗢](https://github.com/Dreamerol/AI-STUDIO) · HTML, CSS, JavaScript, AI/ML
-
-- Developed a platform featuring personal AI projects across Computer Vision, Neural Networks and Applied AI / ML
-- Presented hands-on implementations, experiments, and technical projects developed across all three AI domains
-- Built a responsive HTML, CSS, and JavaScript website for AI research, implementations, and software projects.
-
-  
-
 ### 🌙 [𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API
 
 - Developed a Python application for automated GitHub fork management and synchronization
@@ -280,7 +271,15 @@ Engineering team responsible for the platform’s algorithmic and functional cor
 - Focused on scalable backend design and maintainable system structure
 - Worked with event-driven and data synchronization workflows
 
-   
+  
+  
+### ⚛️ [𝗔𝗜 𝗦𝗧𝗨𝗗𝗜𝗢](https://github.com/Dreamerol/AI-STUDIO) · HTML, CSS, JavaScript, AI/ML
+
+- Developed a platform featuring personal AI projects across Computer Vision, Neural Networks and Applied AI / ML
+- Presented hands-on implementations, experiments, and technical projects developed across all three AI domains
+- Built a responsive HTML, CSS, and JavaScript website for AI research, implementations, and software projects.
+
+    
 
 ### 🟣 [𝗦𝗣𝗜𝗞𝗜𝗡𝗚 𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗦](https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY) · Python
 
