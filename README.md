@@ -434,7 +434,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 <div align="center">
 
-<a href="https://github.com/Dreamerol/AI-STUDIO" target="_blank">
+<a href="https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY" target="_blank">
   <img 
     src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/NN_23.JPG" 
     width="100%"
