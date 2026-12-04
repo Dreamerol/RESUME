@@ -264,12 +264,12 @@ Engineering team responsible for the platform’s algorithmic and functional cor
 - Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
 
 
-### ⚛️ [𝗔𝗜 𝗦𝗧𝗨𝗗𝗜𝗢](https://github.com/Dreamerol/AI-STUDIO) · HTML, CSS, JavaScript, AI
+### ⚛️ [𝗔𝗜 𝗦𝗧𝗨𝗗𝗜𝗢](https://github.com/Dreamerol/AI-STUDIO) · HTML, CSS, JavaScript, AI/ML
 
-- Developed an interactive AI-powered web application with a responsive user interface
-- Integrated AI capabilities into a browser-based application using modern web technologies
-- Designed modular frontend components and interactive user workflows
-- Implemented real-time user interaction and dynamic content rendering
+- Developed a unified platform showcasing personal AI engineering projects across three core domains: Computer Vision, Neural Networks, and Applied AI / Machine Learning
+- Presented hands-on implementations, experiments, and technical projects developed across all three AI domains
+- Organized individual projects into a structured, interactive portfolio, highlighting practical work in computer vision, neural architectures, and applied machine learning
+- Built a responsive web experience using HTML, CSS, and JavaScript to bring together personal AI research, implementations, and software projects
 
 ### 💰 [𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥 𝗠𝗟](https://github.com/Dreamerol/PROFIT-PREDICTOR-ML) · Python, Scikit-learn, Pandas, NumPy
 
