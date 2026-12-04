@@ -255,13 +255,6 @@ Engineering team responsible for the platform’s algorithmic and functional cor
 * Developed CNN, U-Net, image classification, object detection, and depth estimation workflows
 * Explored 3D vision, camera geometry, attention mechanisms, and Vision Transformers
 
- 
-
-### 🟣 [𝗦𝗣𝗜𝗞𝗜𝗡𝗚 𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗦](https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY) · Python
-
-- Implemented Hodgkin–Huxley and Izhikevich neuron models to simulate neural dynamics and firing patterns
-- Developed spike encoding, decoding, and signal reconstruction using one-layer Spiking Neural Networks
-- Evaluated neuron firing behaviors using numerical simulation and Mean Squared Error (MSE)
 
   
 ### ⚛️ [𝗔𝗜 𝗦𝗧𝗨𝗗𝗜𝗢](https://github.com/Dreamerol/AI-STUDIO) · HTML, CSS, JavaScript, AI/ML
@@ -286,6 +279,14 @@ Engineering team responsible for the platform’s algorithmic and functional cor
 - Implemented modular service communication layer for distributed systems
 - Focused on scalable backend design and maintainable system structure
 - Worked with event-driven and data synchronization workflows
+
+   
+
+### 🟣 [𝗦𝗣𝗜𝗞𝗜𝗡𝗚 𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗦](https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY) · Python
+
+- Implemented Hodgkin–Huxley and Izhikevich neuron models to simulate neural dynamics and firing patterns
+- Developed spike encoding, decoding, and signal reconstruction using one-layer Spiking Neural Networks
+- Evaluated neuron firing behaviors using numerical simulation and Mean Squared Error (MSE)
 
 
 
