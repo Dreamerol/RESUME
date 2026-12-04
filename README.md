@@ -436,7 +436,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-[![Neural Networks](https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MIHAELA%20KOSEVA-NN.jpg)](https://dreamerol.github.io/APPLIED-AI-ENGINEER/)
+[![Neural Networks](https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MIHAELA%20KOSEVA-NN.jpg)](https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY)
 
 
 
@@ -543,13 +543,9 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
+
+
 <br><br><br><br>
-
-
-
-
-
-
 
 
 
