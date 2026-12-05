@@ -168,10 +168,7 @@
 
 ## 📝 𝗦𝗨𝗠𝗠𝗔𝗥𝗬
 
-**𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔 (МИХАЕЛА КОСЕВА) is an Software Engineering student at FMI, Sofia University (Софийски университет), with strong foundations in algorithms, mathematics, and analytical problem-solving from SMG, Sofia Mathematical High School** (Софийска математическа гимназия, СМГ).
-
-
-Applied AI / Machine Learning engineer (BSc Software Engineering, Sofia University) with hands-on experience in deep learning and computer vision: building neural networks from scratch, training and evaluating CNN/RNN models in PyTorch, and implementing classical and modern CV pipelines (optical flow, U-Net depth estimation, Vision Transformers). AI/deep-learning experience at MM Solutions; Paysafe Academic Scholarship recipient and FMI mathematics olympiad laureate. Focused on Applied Machine Learning, Data Science, neural networks, predictive analytics, statistical modeling, Data Systems & APIs, and data-driven engineering for real-world applications.**
+**𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔 (МИХАЕЛА КОСЕВА) is an Applied AI / Machine Learning engineer (BSc Software Engineering, Sofia University) with hands-on experience in deep learning and computer vision: building neural networks from scratch, training and evaluating CNN/RNN models in PyTorch, and implementing classical and modern CV pipelines (optical flow, U-Net depth estimation, Vision Transformers). AI/deep-learning experience at MM Solutions; Paysafe Academic Scholarship recipient and FMI mathematics olympiad laureate. Focused on Applied Machine Learning, Data Science, neural networks, predictive analytics, statistical modeling, Data Systems & APIs, and data-driven engineering for real-world applications.**
 
 
 <br>
