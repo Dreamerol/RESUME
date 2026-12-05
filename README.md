@@ -315,18 +315,19 @@ Bachelor’s degree in Software Engineering | Oct 2024 – Present
 
 ## 🛠️ 𝗧𝗘𝗖𝗛𝗡𝗜𝗖𝗔𝗟 𝗦𝗞𝗜𝗟𝗟𝗦
 
-**Languages:** Python, SQL, Java, Clojure, C/C++
 
-**AI & Deep Learning:** PyTorch, TensorFlow, Keras, CNNs, RNNs, U-Net, SNNs, Transformers, Vision Transformers (ViT), attention mechanisms, backpropagation, model training/evaluation, hyperparameter tuning, GPU/CUDA
 
-**Machine Learning:** classification, regression, clustering (K-Means), SVM, decision trees, random forest, Naive Bayes, logistic regression, feature engineering, cross-validation, evaluation (accuracy, precision, recall, AUC)
+💻 **Languages:** Python, SQL, Java, Clojure, C/C++
 
-**Computer Vision:** OpenCV, image processing, classification, object detection, segmentation, optical flow (Lucas-Kanade, Farneback), depth estimation, camera calibration, 3D reconstruction, image quality
+🧠 **AI & Deep Learning:** PyTorch, TensorFlow, Keras, CNNs, RNNs, U-Net, SNNs, Transformers, Vision Transformers (ViT), attention mechanisms, backpropagation, model training/evaluation, hyperparameter tuning, GPU/CUDA
 
-**Data Science & Statistics:** Pandas, NumPy, SciPy, Scikit-learn, XGBoost, LightGBM, Matplotlib, Seaborn, Plotly, EDA, cleaning, visualization, statistical analysis, hypothesis testing, time-series forecasting, linear algebra, probability, numerical methods
+⚛️ **Machine Learning:** classification, regression, clustering (K-Means), SVM, decision trees, random forest, Naive Bayes, logistic regression, feature engineering, cross-validation, evaluation (accuracy, precision, recall, AUC)
 
-**Engineering & Tools:** object-oriented programming, functional programming, algorithms & data structures, multithreading/concurrency, Python automation, automated testing, API/REST, backend development, Git, GitHub, Docker, Linux, Jupyter, Agile/Scrum
+👁️ **Computer Vision:** OpenCV, image processing, classification, object detection, segmentation, optical flow (Lucas-Kanade, Farneback), depth estimation, camera calibration, 3D reconstruction, image quality
 
+📊 **Data Science & Statistics:** Pandas, NumPy, SciPy, Scikit-learn, XGBoost, LightGBM, Matplotlib, Seaborn, Plotly, EDA, cleaning, visualization, statistical analysis, hypothesis testing, time-series forecasting, linear algebra, probability, numerical methods
+
+⚙️ **Engineering & Tools:** object-oriented programming, functional programming, algorithms & data structures, multithreading/concurrency, Python automation, automated testing, API/REST, backend development, Git, GitHub, Docker, Linux, Jupyter, Agile/Scrum
 
 
 <br>
