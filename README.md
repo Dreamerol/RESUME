@@ -250,7 +250,7 @@
 - Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
 
   
-### 🧪 [𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧 – 𝗠𝗟 & 𝗗𝗔𝗧𝗔 𝗔𝗡𝗔𝗟𝗬𝗦𝗜𝗦](https://github.com/Dreamerol/PLACEBO-EFFECT-ML-DATA-ANALYSIS) · Python, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn
+### 🧪 [𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧 – 𝗗𝗔𝗧𝗔 𝗔𝗡𝗔𝗟𝗬𝗦𝗜𝗦](https://github.com/Dreamerol/PLACEBO-EFFECT-ML-DATA-ANALYSIS) · Python, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn
 
 - Analyzed a 118-patient trial (294 person-period records; placebo, pyridoxine, thiotepa)
   <br>with cleaning and EDA;recurrence rates 60.4%, 46.9%, and 47.4% respectively.
