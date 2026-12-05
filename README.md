@@ -215,7 +215,7 @@
 
 ### 📹 [𝗠𝗨𝗟𝗧𝗜-𝗖𝗔𝗠𝗘𝗥𝗔 𝗦𝗬𝗦𝗧𝗘𝗠](https://github.com/Dreamerol/MULTI-CAMERA-SYSTEM) · Python, PyTorch, OpenCV, NumPy
 
-- Developed a concurrent multi-camera system for depth estimation, 3D reconstruction, and real-time proximity detection
+- Developed a multi-camera system for depth estimation, 3D reconstruction, and real-time proximity detection
 - Implemented U-Net depth prediction, feature tracking, and Lucas–Kanade / Farneback optical flow
 - Applied camera calibration, 3D coordinate reconstruction, and Euclidean distance estimation
 - Implemented multithreaded camera processing and event synchronization using Python concurrency primitives
