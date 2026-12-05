@@ -267,6 +267,13 @@
 - Designed an interactive web dashboard and CLI for repository management and synchronization
 - Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
 
+  
+[**Placebo Effect - Applied ML & Data Analysis**](https://github.com/Dreamerol/PLACEBO-EFFECT-ML-DATA-ANALYSIS) — Python, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn
+
+- Analyzed a 118-patient trial (294 person-period records; placebo, pyridoxine, thiotepa) with cleaning and EDA; recurrence rates 60.4%, 46.9%, and 47.4% respectively.
+- Built and compared Random Forest, Logistic Regression, and Neural Network models, validated with cross-validation and accuracy, precision, recall, and AUC.
+
+
  
 ### 🟢 [𝗝𝗔𝗩𝗔 • 𝗖𝗟𝗢𝗝𝗨𝗥𝗘 • 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 𝗦𝗬𝗦𝗧𝗘𝗠𝗦 & 𝗔𝗣𝗜𝘀](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM)
 
