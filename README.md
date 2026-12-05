@@ -192,6 +192,28 @@
 •  Integrated APIs and authored technical documentation; used Fiddler to inspect HTTP traffic and debug request/response flows in an Agile team. 
 •  Featured System: 👉 [𝗝𝗔𝗩𝗔 • 𝗖𝗟𝗢𝗝𝗨𝗥𝗘 • 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 𝗦𝗬𝗦𝗧𝗘𝗠𝗦 & 𝗔𝗣𝗜𝘀](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM/blob/main/README.md)
 
+
+
+
+## 💼 PROFESSIONAL EXPERIENCE
+
+🐙 **Junior Computer Vision / AI Engineer** | MM Solutions, AI Team | Jul 2026 - Present
+
+- Implemented and evaluated computer-vision and deep-learning pipelines in PyTorch, covering optical flow, object detection, CNN architectures (including U-Net), and RNNs.
+- Trained and benchmarked denoising/depth models across multiple datasets and image samples; performed hyperparameter tuning and image-quality analysis (sharpness, brightness, contrast) to improve denoising performance.
+- Built Python automation tooling for data retrieval, embedded-device control, test execution, log extraction, and result analysis, streamlining manual testing workflows.
+- Automated model-configuration updates via gain-based interpolation while preserving device parameters, and implemented model-weight averaging that was integrated into the internal evaluation system.
+- Developed a weight-comparison utility using Relative Error and Euclidean Distance to validate model updates.
+- Analyzed RGB, White Balance (WB), and DP statistics on embedded AI devices (Qualcomm architectures, Rubik Pi).
+
+🐙 **Junior Software Engineer** | ZigiWave, Sofia, Core Algorithms Team | Sep 2025 - Feb 2026
+
+- Designed and implemented data-transfer algorithms enabling interoperable communication and data exchange between two distinct systems.
+- Developed backend functionality in Python, Java, and Clojure, focusing on data processing, integration workflows, and functional programming.
+- Integrated APIs and authored technical documentation; used Fiddler to inspect HTTP traffic and debug request/response flows in an Agile team.
+- Featured System: 👉 [𝗝𝗔𝗩𝗔 • 𝗖𝗟𝗢𝗝𝗨𝗥𝗘 • 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 𝗦𝗬𝗦𝗧𝗘𝗠𝗦 & 𝗔𝗣𝗜𝘀](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM/blob/main/README.md)
+
+
 TECHNICAL SKILLS
 
 Languages: Python, SQL, Java, Clojure, C/C++
