@@ -249,13 +249,18 @@
 - Designed an interactive web dashboard and CLI for repository management and synchronization
 - Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
 
-
   
 ### 🧪 [𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧: 𝗗𝗔𝗧𝗔 𝗔𝗡𝗔𝗟𝗬𝗦𝗜𝗦](https://github.com/Dreamerol/PLACEBO-EFFECT-ML-DATA-ANALYSIS) · Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn
 
 - Analyzed a 118-patient trial (294 person-period records; placebo, pyridoxine, thiotepa) with cleaning and EDA; recurrence rates 60.4%, 46.9%, and 47.4% respectively.
 - Built and compared Random Forest, Logistic Regression, and Neural Network models, validated with cross-validation and accuracy, precision, recall, and AUC.
 
+  
+### ⚛️ [𝗔𝗜 𝗦𝗧𝗨𝗗𝗜𝗢](https://github.com/Dreamerol/AI-STUDIO) · HTML, CSS, JavaScript, AI/ML
+
+- Developed a platform featuring personal AI projects across Computer Vision, Neural Networks and Applied AI / ML
+- Presented hands-on implementations, experiments, and technical projects developed across all three AI domains
+- Built a responsive HTML, CSS, and JavaScript website for AI research, implementations, and software projects.
 
 
 ### 💰 [𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥 𝗠𝗟](https://github.com/Dreamerol/PROFIT-PREDICTOR-ML) · Python, Scikit-learn, Pandas, NumPy
@@ -271,13 +276,6 @@
 - Implemented modular service communication layer for distributed systems
 - Focused on scalable backend design and maintainable system structure
 - Worked with event-driven and data synchronization workflows
-
-  
-### ⚛️ [𝗔𝗜 𝗦𝗧𝗨𝗗𝗜𝗢](https://github.com/Dreamerol/AI-STUDIO) · HTML, CSS, JavaScript, AI/ML
-
-- Developed a platform featuring personal AI projects across Computer Vision, Neural Networks and Applied AI / ML
-- Presented hands-on implementations, experiments, and technical projects developed across all three AI domains
-- Built a responsive HTML, CSS, and JavaScript website for AI research, implementations, and software projects.
 
 
 
