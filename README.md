@@ -199,7 +199,7 @@
 - Designed and implemented data-transfer algorithms enabling interoperable communication and data exchange between two distinct systems.
 - Developed backend functionality in Python, Java, and Clojure, focusing on data processing, integration workflows, and functional programming.
 - Integrated APIs and authored technical documentation; used Fiddler to inspect HTTP traffic and debug request/response flows in an Agile team.
-- Featured System: 👉 [𝗝𝗔𝗩𝗔 • 𝗖𝗟𝗢𝗝𝗨𝗥𝗘 • 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 𝗦𝗬𝗦𝗧𝗘𝗠𝗦 & 𝗔𝗣𝗜𝘀](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM/blob/main/README.md)
+
 
 
 <br>
