@@ -177,8 +177,11 @@
 
 ## 💼 PROFESSIONAL EXPERIENCE
 
-🐙 JUNIOR SOFTWARE DEVELOPER —  ZIGIWAVE, SOFIA | SEP 2025 – FEB 2026 <br>
-    Core Algorithms & System Integration Team
+🐙 Junior Computer Vision / AI Engineer  |  MM Solutions, AI Team  —  Jul 2026 - Present<br>
+ 
+    
+    
+
 
 Engineering team responsible for the platform’s algorithmic and functional core, focusing on high-performance data transfer, transformation, and synchronization between independent systems using Clojure for scalable backend solutions.
 
