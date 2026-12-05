@@ -256,12 +256,6 @@
 - Built and compared Random Forest, Logistic Regression, and Neural Network models, validated with cross-validation and accuracy, precision, recall, and AUC.
 
 
-### 💰 [𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥 𝗠𝗟](https://github.com/Dreamerol/PROFIT-PREDICTOR-ML) · Python, Scikit-learn, Pandas, NumPy
-
-- Built an end-to-end ML pipeline for profit forecasting and trend analysis
-- Conducted EDA, feature engineering, and preprocessing
-- Implemented regression, decision trees, and time series models
-  
  
 ### 🟢 [𝗝𝗔𝗩𝗔 • 𝗖𝗟𝗢𝗝𝗨𝗥𝗘 • 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 𝗦𝗬𝗦𝗧𝗘𝗠𝗦 & 𝗔𝗣𝗜𝘀](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM)
 
@@ -271,7 +265,14 @@
 - Worked with event-driven and data synchronization workflows
 
 
+### 💰 [𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥 𝗠𝗟](https://github.com/Dreamerol/PROFIT-PREDICTOR-ML) · Python, Scikit-learn, Pandas, NumPy
 
+- Built an end-to-end ML pipeline for profit forecasting and trend analysis
+- Conducted EDA, feature engineering, and preprocessing
+- Implemented regression, decision trees, and time series models
+
+
+  
 
 <br>
 
