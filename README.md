@@ -177,6 +177,10 @@
 
 ## 💼 PROFESSIONAL EXPERIENCE
 
+
+<br>
+
+
 🐙 **Junior Computer Vision / AI Engineer** | MM Solutions, AI Team | Jul 2026 - Present
 
 - Implemented and evaluated computer-vision and deep-learning pipelines in PyTorch, covering optical flow, object detection, CNN architectures (including U-Net), and RNNs.
@@ -185,6 +189,10 @@
 - Automated model-configuration updates via gain-based interpolation while preserving device parameters, and implemented model-weight averaging that was integrated into the internal evaluation system.
 - Developed a weight-comparison utility using Relative Error and Euclidean Distance to validate model updates.
 - Analyzed RGB, White Balance (WB), and DP statistics on embedded AI devices (Qualcomm architectures, Rubik Pi).
+  
+
+ <br>
+
 
 🐙 **Junior Software Engineer** | ZigiWave, Sofia, Core Algorithms Team | Sep 2025 - Feb 2026
 
