@@ -181,7 +181,7 @@
 <br>
 
 
-🐙 **Junior Computer Vision / AI Engineer** | MM Solutions, AI Team | Jul 2026 - Present
+⚛️ **Junior Computer Vision / AI Engineer** | MM Solutions, AI Team | Jul 2026 - Present
 
 - Implemented and evaluated computer-vision and deep-learning pipelines in PyTorch, covering optical flow, object detection, CNN architectures (including U-Net), and RNNs.
 - Trained and benchmarked denoising/depth models across multiple datasets and image samples; performed hyperparameter tuning and image-quality analysis (sharpness, brightness, contrast) to improve denoising performance.
@@ -194,7 +194,7 @@
  <br>
 
 
-🐙 **Junior Software Engineer** | ZigiWave, Sofia, Core Algorithms & System Integration Team | Sep 2025 - Feb 2026
+💻 **Junior Software Engineer** | ZigiWave, Sofia, Core Algorithms & System Integration Team | Sep 2025 - Feb 2026
 
 
 - Engineered backend services and data-processing components using **Java** and **Clojure**, contributing to scalable platform architecture.
