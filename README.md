@@ -174,46 +174,32 @@
 <br>
 
 
-
 ## 💼 PROFESSIONAL EXPERIENCE
 
-🐙 Junior Computer Vision / AI Engineer  |  MM Solutions, AI Team  —  Jul 2026 - Present<br>
- 
-    
-    
+🐙 Junior Computer Vision / AI Engineer  |  MM Solutions, AI Team  |  Jul 2026 - Present<br>
 
+•  Implemented and evaluated computer-vision and deep-learning pipelines in PyTorch, covering optical flow, object detection, CNN architectures (including U-Net), and RNNs.
+•  Trained and benchmarked denoising/depth models across multiple datasets and image samples; performed hyperparameter tuning and image-quality analysis (sharpness, brightness, contrast) to improve denoising performance.
+•  Built Python automation tooling for data retrieval, embedded-device control, test execution, log extraction, and result analysis, streamlining manual testing workflows.
+•  Automated model-configuration updates via gain-based interpolation while preserving device parameters, and implemented model-weight averaging that was integrated into the internal evaluation system.
+•  Developed a weight-comparison utility using Relative Error and Euclidean Distance to validate model updates.
+•  Analyzed RGB, White Balance (WB), and DP statistics on embedded AI devices (Qualcomm architectures, Rubik Pi).
+   
+🐙 Junior Software Engineer  |  ZigiWave, Sofia, Core Algorithms Team  |  Sep 2025 - Feb 2026<br>
 
-Engineering team responsible for the platform’s algorithmic and functional core, focusing on high-performance data transfer, transformation, and synchronization between independent systems using Clojure for scalable backend solutions.
+•  Designed and implemented data-transfer algorithms enabling interoperable communication and data exchange between two distinct systems.
+•  Developed backend functionality in Python, Java, and Clojure, focusing on data processing, integration workflows, and functional programming.
+•  Integrated APIs and authored technical documentation; used Fiddler to inspect HTTP traffic and debug request/response flows in an Agile team. 
+•  Featured System: 👉 [𝗝𝗔𝗩𝗔 • 𝗖𝗟𝗢𝗝𝗨𝗥𝗘 • 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 𝗦𝗬𝗦𝗧𝗘𝗠𝗦 & 𝗔𝗣𝗜𝘀](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM/blob/main/README.md)
 
+TECHNICAL SKILLS
 
-- Developed services and data pipelines using **Java** and **Clojure**
-- Built REST API integrations supporting internal platform communication and data synchronization
-- Designed modular components following clean architecture principles
-- Contributed to systems handling **high-volume data processing workflows**
-- Participated in Agile development, code reviews, debugging, and Git-based collaboration
-
-
-### 📝 𝗦𝗘𝗟𝗘𝗖𝗧𝗘𝗗 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 & 𝗜𝗡𝗧𝗘𝗚𝗥𝗔𝗧𝗜𝗢𝗡 𝗪𝗢𝗥𝗞
-
-- Developed API-driven components for distributed system integration  
-- Designed data workflows improving system efficiency and throughput  
-- Worked on scalable integration patterns and event-driven architectures  
-- Supported production systems used in internal platform operations  
-- Featured System: 👉 [𝗝𝗔𝗩𝗔 • 𝗖𝗟𝗢𝗝𝗨𝗥𝗘 • 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 𝗦𝗬𝗦𝗧𝗘𝗠𝗦 & 𝗔𝗣𝗜𝘀](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM/blob/main/README.md)
-
-
-
-
-### 🔥 𝗘𝗡𝗚𝗜𝗡𝗘𝗘𝗥𝗜𝗡𝗚 𝗜𝗠𝗣𝗔𝗖𝗧 & 𝗭𝗜𝗚𝗜𝗪𝗔𝗩𝗘 𝗘𝗫𝗣𝗘𝗥𝗜𝗘𝗡𝗖𝗘
-
-- Built and maintained distributed backend services, focusing on scalable API-driven architecture using **Java** and **Clojure**
-- Contributed to event-driven data processing pipelines supporting internal platform workflows and service integrations
-- Improved API reliability by reducing failure rates through modular service design, debugging, and system-level root-cause analysis
-- Strengthened system maintainability and delivery speed via structured code reviews, Git workflows, and collaborative engineering practices
-- Designed and supported data integration patterns across backend services and APIs
-
-
-**Technologies:** Java • Clojure • Python • REST APIs • Distributed Systems • Data Processing • System Integration
+Languages: Python, SQL, Java, Clojure, C/C++
+AI & Deep Learning: PyTorch, TensorFlow, Keras, CNNs, RNNs, U-Net, SNNs, Transformers, Vision Transformers (ViT), attention mechanisms, backpropagation, model training/evaluation, hyperparameter tuning, GPU/CUDA
+Machine Learning: classification, regression, clustering (K-Means), SVM, decision trees, random forest, Naive Bayes, logistic regression, feature engineering, cross-validation, evaluation (accuracy, precision, recall, AUC)
+Computer Vision: OpenCV, image processing, classification, object detection, segmentation, optical flow (Lucas-Kanade, Farneback), depth estimation, camera calibration, 3D reconstruction, image quality
+Data Science & Statistics: Pandas, NumPy, SciPy, Scikit-learn, XGBoost, LightGBM, Matplotlib, Seaborn, Plotly, EDA, cleaning, visualization, statistical analysis, hypothesis testing, time-series forecasting, linear algebra, probability, numerical methods
+Engineering & Tools: object-oriented programming, functional programming, algorithms & data structures, multithreading/concurrency, Python automation, automated testing, API/REST, backend development, Git, GitHub, Docker, Linux, Jupyter, Agile/Scrum
 
 
 
