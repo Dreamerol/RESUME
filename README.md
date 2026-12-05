@@ -217,6 +217,14 @@
 - Implemented multithreaded camera processing and event synchronization using Python concurrency primitives
 
 
+### 👁️ [𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡](https://github.com/Dreamerol/COMPUTER-VISION) · Python, OpenCV, PyTorch
+
+* Implemented image processing, Lucas–Kanade optical flow, segmentation, and motion tracking techniques
+* Developed CNN, U-Net, image classification, object detection, and depth estimation workflows
+* Explored 3D vision, camera geometry, attention mechanisms, and Vision Transformers
+
+
+
 ### 🧠 [𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗞𝗦](https://github.com/Dreamerol/NEURAL-NETWORKS) · Python, TensorFlow
 
 - Designed and evaluated neural networks achieving 90%+ accuracy
@@ -231,15 +239,6 @@
 - Developed spike encoding, decoding, and signal reconstruction using one-layer Spiking Neural Networks
 - Evaluated neuron firing behaviors using numerical simulation and Mean Squared Error (MSE)
 
-
-
-### 👁️ [𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡](https://github.com/Dreamerol/COMPUTER-VISION) · Python, OpenCV, PyTorch
-
-* Implemented image processing, Lucas–Kanade optical flow, segmentation, and motion tracking techniques
-* Developed CNN, U-Net, image classification, object detection, and depth estimation workflows
-* Explored 3D vision, camera geometry, attention mechanisms, and Vision Transformers
-
-
   
 ### 🌙 [𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API
 
@@ -249,28 +248,12 @@
 - Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
 
 
-
 ### 💰 [𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥 𝗠𝗟](https://github.com/Dreamerol/PROFIT-PREDICTOR-ML) · Python, Scikit-learn, Pandas, NumPy
 
 - Built an end-to-end ML pipeline for profit forecasting and trend analysis
 - Conducted EDA, feature engineering, and preprocessing
 - Implemented regression, decision trees, and time series models
   
- 
-  
-### ⚛️ [𝗔𝗜 𝗦𝗧𝗨𝗗𝗜𝗢](https://github.com/Dreamerol/AI-STUDIO) · HTML, CSS, JavaScript, AI/ML
-
-- Developed a platform featuring personal AI projects across Computer Vision, Neural Networks and Applied AI / ML
-- Presented hands-on implementations, experiments, and technical projects developed across all three AI domains
-- Built a responsive HTML, CSS, and JavaScript website for AI research, implementations, and software projects.
-
-
-  
-### 🧪 [𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧: 𝗗𝗔𝗧𝗔 𝗔𝗡𝗔𝗟𝗬𝗦𝗜𝗦](https://github.com/Dreamerol/PLACEBO-EFFECT-ML-DATA-ANALYSIS) · Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn
-
-- Analyzed a 118-patient trial (294 person-period records; placebo, pyridoxine, thiotepa) with cleaning and EDA; recurrence rates 60.4%, 46.9%, and 47.4% respectively.
-- Built and compared Random Forest, Logistic Regression, and Neural Network models, validated with cross-validation and accuracy, precision, recall, and AUC.
-
 
  
 ### 🟢 [𝗝𝗔𝗩𝗔 • 𝗖𝗟𝗢𝗝𝗨𝗥𝗘 • 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 𝗦𝗬𝗦𝗧𝗘𝗠𝗦 & 𝗔𝗣𝗜𝘀](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM)
@@ -280,7 +263,20 @@
 - Focused on scalable backend design and maintainable system structure
 - Worked with event-driven and data synchronization workflows
 
+
   
+### 🧪 [𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧: 𝗗𝗔𝗧𝗔 𝗔𝗡𝗔𝗟𝗬𝗦𝗜𝗦](https://github.com/Dreamerol/PLACEBO-EFFECT-ML-DATA-ANALYSIS) · Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn
+
+- Analyzed a 118-patient trial (294 person-period records; placebo, pyridoxine, thiotepa) with cleaning and EDA; recurrence rates 60.4%, 46.9%, and 47.4% respectively.
+- Built and compared Random Forest, Logistic Regression, and Neural Network models, validated with cross-validation and accuracy, precision, recall, and AUC.
+  
+  
+### ⚛️ [𝗔𝗜 𝗦𝗧𝗨𝗗𝗜𝗢](https://github.com/Dreamerol/AI-STUDIO) · HTML, CSS, JavaScript, AI/ML
+
+- Developed a platform featuring personal AI projects across Computer Vision, Neural Networks and Applied AI / ML
+- Presented hands-on implementations, experiments, and technical projects developed across all three AI domains
+- Built a responsive HTML, CSS, and JavaScript website for AI research, implementations, and software projects.
+
 
 
 <br>
