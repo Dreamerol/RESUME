@@ -213,7 +213,7 @@
 ## 🟢 [𝗙𝗘𝗔𝗧𝗨𝗥𝗘𝗗 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦](https://github.com/Dreamerol/PORTFOLIO)
 
 
-### 📹 [Multi-Camera Depth Estimation & 3D Proximity Detection System](https://github.com/Dreamerol/MULTI-CAMERA-SYSTEM) · Python, PyTorch, OpenCV, NumPy, Multithreading
+### 📹 [𝗠𝗨𝗟𝗧𝗜-𝗖𝗔𝗠𝗘𝗥𝗔 𝗦𝗬𝗦𝗧𝗘𝗠](https://github.com/Dreamerol/MULTI-CAMERA-SYSTEM) · Python, PyTorch, OpenCV, NumPy, Multithreading
 
 - Developed a multi-camera system for depth estimation, 3D reconstruction, and real-time proximity detection
 - Implemented U-Net depth prediction, feature tracking, and Lucas–Kanade / Farneback optical flow
