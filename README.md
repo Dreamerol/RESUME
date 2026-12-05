@@ -283,8 +283,6 @@
 
 
 
-## 🛠️ 𝗧𝗘𝗖𝗛𝗡𝗜𝗖𝗔𝗟 𝗦𝗞𝗜𝗟𝗟𝗦
-
 ## 🛠️ [𝗧𝗘𝗖𝗛𝗡𝗜𝗖𝗔𝗟 𝗦𝗞𝗜𝗟𝗟𝗦](https://github.com/Dreamerol/ALLSTATS)
 
 💻 **Languages:** Python, SQL, Java, Clojure, C/C++
