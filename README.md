@@ -255,7 +255,7 @@
 - Analyzed a 118-patient trial (294 person-period records; placebo, pyridoxine, thiotepa)
   <br>with cleaning and EDA;recurrence rates 60.4%, 46.9%, and 47.4% respectively.
 - Built and compared Random Forest, Logistic Regression, and Neural Network models, validated
-  <br>with <br>cross-validation and accuracy, precision, recall, and AUC.
+  <br>with cross-validation and accuracy, precision, recall, and AUC.
 
 
  
