@@ -175,7 +175,7 @@
 
 
 
-## 💼 PROFESSIONAL EXPERIENCE
+## 💼 𝗣𝗥𝗢𝗙𝗘𝗦𝗦𝗜𝗢𝗡𝗔𝗟 𝗘𝗫𝗣𝗘𝗥𝗜𝗘𝗡𝗖𝗘
 
 
 <br>
