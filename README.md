@@ -206,7 +206,6 @@
 
 
 
-
 ## 🛠️ TECHNICAL SKILLS
 
 **Languages:** Python, SQL, Java, Clojure, C/C++
@@ -220,7 +219,6 @@
 **Data Science & Statistics:** Pandas, NumPy, SciPy, Scikit-learn, XGBoost, LightGBM, Matplotlib, Seaborn, Plotly, EDA, cleaning, visualization, statistical analysis, hypothesis testing, time-series forecasting, linear algebra, probability, numerical methods
 
 **Engineering & Tools:** object-oriented programming, functional programming, algorithms & data structures, multithreading/concurrency, Python automation, automated testing, API/REST, backend development, Git, GitHub, Docker, Linux, Jupyter, Agile/Scrum
-
 
 
 
@@ -246,7 +244,8 @@
 - Applied ML to dynamic system modeling (SIR model, ODE simulations)
 
 
-### 🧪 [𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧 – 𝗔𝗣𝗣𝗟𝗜𝗘𝗗 𝗠𝗟 & 𝗗𝗔𝗧𝗔 𝗔𝗡𝗔𝗟𝗬𝗦𝗜𝗦](https://github.com/Dreamerol/PLACEBO-EFFECT-ML-DATA-ANALYSIS) · Python, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn
+### 🧪 [𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧 – 𝗔𝗣𝗣𝗟𝗜𝗘𝗗 𝗠𝗟 & 𝗗𝗔𝗧𝗔 𝗔𝗡𝗔𝗟𝗬𝗦𝗜𝗦](https://github.com/Dreamerol/PLACEBO-EFFECT-ML-DATA-ANALYSIS) · Python, Pandas, NumPy, <br>
+  Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn
 
 - Analyzed a 118-patient trial (294 person-period records; placebo, pyridoxine, thiotepa) with cleaning and EDA; recurrence rates 60.4%, 46.9%, and 47.4% respectively.
 - Built and compared Random Forest, Logistic Regression, and Neural Network models, validated with cross-validation and accuracy, precision, recall, and AUC.
