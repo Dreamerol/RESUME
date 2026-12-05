@@ -315,7 +315,7 @@ Bachelor’s degree in Software Engineering | Oct 2024 – Present
 
 
 
-## 🛠️ TECHNICAL SKILLS
+## 🛠️ 𝗧𝗘𝗖𝗛𝗡𝗜𝗖𝗔𝗟 𝗦𝗞𝗜𝗟𝗟𝗦
 
 **Languages:** Python, SQL, Java, Clojure, C/C++
 
