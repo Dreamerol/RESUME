@@ -197,7 +197,7 @@
 🐙 **Junior Software Engineer** | ZigiWave, Sofia, Core Algorithms & System Integration Team | Sep 2025 - Feb 2026
 
 
-- Engineered backend services and data-processing components using **Java** and **Clojure**, contributing to scalable and reliable platform architecture.
+- Engineered backend services and data-processing components using **Java** and **Clojure**, contributing to scalable platform architecture.
 - Developed **REST API integrations** and backend logic for inter-service communication, data exchange, and synchronization across independent systems.
 - Implemented modular software components following **Clean Architecture**, separation of concerns, and reusable design principles.
 - Contributed to distributed data-processing workflows, focusing on **system integration, processing efficiency, and service reliability**.
