@@ -174,26 +174,6 @@
 <br>
 
 
-## 💼 PROFESSIONAL EXPERIENCE
-
-🐙 Junior Computer Vision / AI Engineer  |  MM Solutions, AI Team  |  Jul 2026 - Present<br>
-
-•  Implemented and evaluated computer-vision and deep-learning pipelines in PyTorch, covering optical flow, object detection, CNN architectures (including U-Net), and RNNs.
-•  Trained and benchmarked denoising/depth models across multiple datasets and image samples; performed hyperparameter tuning and image-quality analysis (sharpness, brightness, contrast) to improve denoising performance.
-•  Built Python automation tooling for data retrieval, embedded-device control, test execution, log extraction, and result analysis, streamlining manual testing workflows.
-•  Automated model-configuration updates via gain-based interpolation while preserving device parameters, and implemented model-weight averaging that was integrated into the internal evaluation system.
-•  Developed a weight-comparison utility using Relative Error and Euclidean Distance to validate model updates.
-•  Analyzed RGB, White Balance (WB), and DP statistics on embedded AI devices (Qualcomm architectures, Rubik Pi).
-   
-🐙 Junior Software Engineer  |  ZigiWave, Sofia, Core Algorithms Team  |  Sep 2025 - Feb 2026<br>
-
-•  Designed and implemented data-transfer algorithms enabling interoperable communication and data exchange between two distinct systems.
-•  Developed backend functionality in Python, Java, and Clojure, focusing on data processing, integration workflows, and functional programming.
-•  Integrated APIs and authored technical documentation; used Fiddler to inspect HTTP traffic and debug request/response flows in an Agile team. 
-•  Featured System: 👉 [𝗝𝗔𝗩𝗔 • 𝗖𝗟𝗢𝗝𝗨𝗥𝗘 • 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 𝗦𝗬𝗦𝗧𝗘𝗠𝗦 & 𝗔𝗣𝗜𝘀](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM/blob/main/README.md)
-
-
-
 
 ## 💼 PROFESSIONAL EXPERIENCE
 
@@ -214,14 +194,20 @@
 - Featured System: 👉 [𝗝𝗔𝗩𝗔 • 𝗖𝗟𝗢𝗝𝗨𝗥𝗘 • 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 𝗦𝗬𝗦𝗧𝗘𝗠𝗦 & 𝗔𝗣𝗜𝘀](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM/blob/main/README.md)
 
 
-TECHNICAL SKILLS
 
-Languages: Python, SQL, Java, Clojure, C/C++
-AI & Deep Learning: PyTorch, TensorFlow, Keras, CNNs, RNNs, U-Net, SNNs, Transformers, Vision Transformers (ViT), attention mechanisms, backpropagation, model training/evaluation, hyperparameter tuning, GPU/CUDA
-Machine Learning: classification, regression, clustering (K-Means), SVM, decision trees, random forest, Naive Bayes, logistic regression, feature engineering, cross-validation, evaluation (accuracy, precision, recall, AUC)
-Computer Vision: OpenCV, image processing, classification, object detection, segmentation, optical flow (Lucas-Kanade, Farneback), depth estimation, camera calibration, 3D reconstruction, image quality
-Data Science & Statistics: Pandas, NumPy, SciPy, Scikit-learn, XGBoost, LightGBM, Matplotlib, Seaborn, Plotly, EDA, cleaning, visualization, statistical analysis, hypothesis testing, time-series forecasting, linear algebra, probability, numerical methods
-Engineering & Tools: object-oriented programming, functional programming, algorithms & data structures, multithreading/concurrency, Python automation, automated testing, API/REST, backend development, Git, GitHub, Docker, Linux, Jupyter, Agile/Scrum
+## 🛠️ TECHNICAL SKILLS
+
+**Languages:** Python, SQL, Java, Clojure, C/C++
+
+**AI & Deep Learning:** PyTorch, TensorFlow, Keras, CNNs, RNNs, U-Net, SNNs, Transformers, Vision Transformers (ViT), attention mechanisms, backpropagation, model training/evaluation, hyperparameter tuning, GPU/CUDA
+
+**Machine Learning:** classification, regression, clustering (K-Means), SVM, decision trees, random forest, Naive Bayes, logistic regression, feature engineering, cross-validation, evaluation (accuracy, precision, recall, AUC)
+
+**Computer Vision:** OpenCV, image processing, classification, object detection, segmentation, optical flow (Lucas-Kanade, Farneback), depth estimation, camera calibration, 3D reconstruction, image quality
+
+**Data Science & Statistics:** Pandas, NumPy, SciPy, Scikit-learn, XGBoost, LightGBM, Matplotlib, Seaborn, Plotly, EDA, cleaning, visualization, statistical analysis, hypothesis testing, time-series forecasting, linear algebra, probability, numerical methods
+
+**Engineering & Tools:** object-oriented programming, functional programming, algorithms & data structures, multithreading/concurrency, Python automation, automated testing, API/REST, backend development, Git, GitHub, Docker, Linux, Jupyter, Agile/Scrum
 
 
 
