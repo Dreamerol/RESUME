@@ -194,11 +194,14 @@
  <br>
 
 
-🐙 **Junior Software Engineer** | ZigiWave, Sofia, Core Algorithms Team | Sep 2025 - Feb 2026
+🐙 **Junior Software Engineer** | ZigiWave, Sofia, Core Algorithms & System Integration Team | Sep 2025 - Feb 2026
 
-- Designed and implemented data-transfer algorithms enabling interoperable communication and data exchange between two distinct systems.
-- Developed backend functionality in Python, Java, and Clojure, focusing on data processing, integration workflows, and functional programming.
-- Integrated APIs and authored technical documentation; used Fiddler to inspect HTTP traffic and debug request/response flows in an Agile team.
+- Engineered backend services and data-processing components using **Java** and **Clojure**, contributing to scalable, modular, and maintainable software systems.
+- Designed and implemented **RESTful API integrations** for inter-service communication, data exchange, and synchronization across distributed systems.
+- Developed reusable backend components following **Clean Architecture**, modular design, and separation of concerns principles.
+- Contributed to **high-throughput data-processing pipelines** and event-driven workflows, supporting efficient data transformation and system interoperability.
+- Performed systematic debugging, code analysis, and **root-cause investigation** to identify backend issues and improve service reliability.
+- Applied software engineering best practices through code reviews, Git-based version control, collaborative development, and **Agile/Scrum** workflows.
 
 
 
