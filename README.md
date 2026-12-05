@@ -198,7 +198,7 @@
 
 
 - Engineered backend services and data-processing components using **Java** and **Clojure**, contributing to scalable platform architecture.
-- Developed **REST API integrations** and backend logic for inter-service communication, data exchange, and synchronization across independent systems.
+- Implemented **REST API integrations** enabling inter-service communication, data exchange, and synchronization across distributed systems.
 - Implemented modular software components following **Clean Architecture**, separation of concerns, and reusable design principles.
 - Contributed to distributed data-processing workflows, focusing on **system integration, processing efficiency, and service reliability**.
 - Investigated backend issues through debugging, code analysis, and root-cause analysis, supporting system stability and maintainability.
