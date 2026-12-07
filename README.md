@@ -244,7 +244,7 @@
 - Evaluated neuron firing behaviors using numerical simulation and Mean Squared Error (MSE)
   
   
-### 🌙 [𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API
+### 🌙 [𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API, JavaScript, HTML, CSS
 
 - Developed a Python application for automated GitHub fork management and synchronization
 - Implemented GitHub App authentication, repository discovery, and upstream synchronization workflows
