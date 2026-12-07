@@ -225,6 +225,14 @@
 - Applied ML to dynamic system modeling (SIR model, ODE simulations)
 
 
+### ⚛️ [𝗔𝗜 𝗗𝗔𝗧𝗔 𝗥𝗘𝗧𝗥𝗜𝗘𝗩𝗔𝗟 𝗔𝗟𝗚𝗢𝗥𝗜𝗧𝗛𝗠𝗦](https://github.com/Dreamerol/AI-DATA-RETRIEVAL-ALGORITHMS) · Python, NumPy, Machine Learning, Data Retrieval
+
+- Implemented fundamental Machine Learning and Data Retrieval algorithms from scratch using Python and NumPy
+- Developed K-Means clustering, document vectorization, word embeddings, and document similarity techniques
+- Implemented Logistic Regression, Softmax classification, Cross-Entropy loss, and analytical gradient computation
+- Explored Markov Models, Trie-based data structures, and probabilistic text modeling
+- Applied vectorized numerical operations, mathematical optimization, and algorithmic experimentation
+
 ### 👁️ [𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡 𝗟𝗔𝗕](https://github.com/Dreamerol/COMPUTER-VISION-LAB) · Python, NumPy, SciPy, OpenCV, PyTorch
 
 * Implemented image processing, Lucas–Kanade optical flow, segmentation, and motion tracking techniques
