@@ -218,14 +218,28 @@
 - Implemented multithreaded camera processing and event synchronization using Python concurrency primitives
 
 
+### 👁️ [𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡 𝗟𝗔𝗕](https://github.com/Dreamerol/COMPUTER-VISION-LAB) · Python, NumPy, SciPy, OpenCV, PyTorch
+
+* Implemented image processing, Lucas–Kanade optical flow, segmentation, and motion tracking techniques
+* Developed CNN, U-Net, image classification, object detection, and depth estimation workflows
+* Explored 3D vision, camera geometry, attention mechanisms, and Vision Transformers
+
+  
 ### 🧠 [𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗞𝗦](https://github.com/Dreamerol/NEURAL-NETWORKS) · Python, NumPy, TensorFlow/Keras, Matplotlib
 
 - Designed and evaluated neural networks achieving 90%+ accuracy
 - Implemented backpropagation and gradient descent from scratch
 - Applied ML to dynamic system modeling (SIR model, ODE simulations)
 
+  
+### 🟣 [𝗦𝗣𝗜𝗞𝗜𝗡𝗚 𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗦](https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY) · Python, NumPy, Machine Learning, Differential Equations
 
-### ⚛️ [𝗔𝗜 𝗗𝗔𝗧𝗔 𝗥𝗘𝗧𝗥𝗜𝗘𝗩𝗔𝗟 𝗔𝗟𝗚𝗢𝗥𝗜𝗧𝗛𝗠𝗦](https://github.com/Dreamerol/AI-DATA-RETRIEVAL-ALGORITHMS) · Python, NumPy, Machine Learning, Data Retrieval
+- Implemented Hodgkin–Huxley and Izhikevich neuron models to simulate neural dynamics and firing patterns
+- Developed spike encoding, decoding, and signal reconstruction using one-layer Spiking Neural Networks
+- Evaluated neuron firing behaviors using numerical simulation and Mean Squared Error (MSE)
+
+
+### ⚛️ [𝗔𝗜 𝗗𝗔𝗧𝗔 𝗥𝗘𝗧𝗥𝗜𝗘𝗩𝗔𝗟](https://github.com/Dreamerol/AI-DATA-RETRIEVAL-ALGORITHMS) · Python, NumPy, Machine Learning, Data Retrieval
 
 - Implemented fundamental Machine Learning and Data Retrieval algorithms from scratch using Python and NumPy
 - Developed K-Means clustering, document vectorization, word embeddings, and document similarity techniques
@@ -233,18 +247,6 @@
 - Explored Markov Models, Trie-based data structures, and probabilistic text modeling
 - Applied vectorized numerical operations, mathematical optimization, and algorithmic experimentation
 
-### 👁️ [𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡 𝗟𝗔𝗕](https://github.com/Dreamerol/COMPUTER-VISION-LAB) · Python, NumPy, SciPy, OpenCV, PyTorch
-
-* Implemented image processing, Lucas–Kanade optical flow, segmentation, and motion tracking techniques
-* Developed CNN, U-Net, image classification, object detection, and depth estimation workflows
-* Explored 3D vision, camera geometry, attention mechanisms, and Vision Transformers
-
-
-### 🟣 [𝗦𝗣𝗜𝗞𝗜𝗡𝗚 𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗦](https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY) · Python, NumPy, Machine Learning, Differential Equations
-
-- Implemented Hodgkin–Huxley and Izhikevich neuron models to simulate neural dynamics and firing patterns
-- Developed spike encoding, decoding, and signal reconstruction using one-layer Spiking Neural Networks
-- Evaluated neuron firing behaviors using numerical simulation and Mean Squared Error (MSE)
 
  
 ### 🧪 [𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧](https://github.com/Dreamerol/PLACEBO-EFFECT-ML-DATA-ANALYSIS) · Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn
