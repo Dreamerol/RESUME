@@ -230,19 +230,19 @@
 - Applied ML to dynamic system modeling (SIR model, ODE simulations)
 
 
-### 🟣 [𝗦𝗣𝗜𝗞𝗜𝗡𝗚 𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗦](https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY) · Python, NumPy, Machine Learning, Differential Equations
-
-- Implemented Hodgkin–Huxley and Izhikevich neuron models to simulate neural dynamics and firing patterns
-- Developed spike encoding, decoding, and signal reconstruction using one-layer Spiking Neural Networks
-- Evaluated neuron firing behaviors using numerical simulation and Mean Squared Error (MSE)
-
-
 ### 👁️ [𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡 𝗟𝗔𝗕](https://github.com/Dreamerol/COMPUTER-VISION) · Python, NumPy, SciPy, OpenCV, PyTorch
 
 * Implemented image processing, Lucas–Kanade optical flow, segmentation, and motion tracking techniques
 * Developed CNN, U-Net, image classification, object detection, and depth estimation workflows
 * Explored 3D vision, camera geometry, attention mechanisms, and Vision Transformers
 
+
+### 🟣 [𝗦𝗣𝗜𝗞𝗜𝗡𝗚 𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗦](https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY) · Python, NumPy, Machine Learning, Differential Equations
+
+- Implemented Hodgkin–Huxley and Izhikevich neuron models to simulate neural dynamics and firing patterns
+- Developed spike encoding, decoding, and signal reconstruction using one-layer Spiking Neural Networks
+- Evaluated neuron firing behaviors using numerical simulation and Mean Squared Error (MSE)
+  
   
 ### 🌙 [𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API
 
@@ -260,13 +260,10 @@
   <br>with cross-validation and accuracy, precision, recall, and AUC.
 
 
-
-
 ### 💰 [𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥 𝗠𝗟](https://github.com/Dreamerol/PROFIT-PREDICTOR-ML) · Python, Scikit-learn, Pandas, NumPy, Matplotlib
 - Built an end-to-end ML pipeline for profit forecasting and trend analysis
 - Conducted EDA, feature engineering, and preprocessing
 - Implemented regression, decision trees, and time series models
-
 
  
 ### 🟢 [𝗝𝗔𝗩𝗔 • 𝗖𝗟𝗢𝗝𝗨𝗥𝗘 • 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 𝗦𝗬𝗦𝗧𝗘𝗠𝗦 & 𝗔𝗣𝗜𝘀](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM)
