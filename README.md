@@ -241,11 +241,10 @@
 
 ### ⚛️ [𝗗𝗘𝗘𝗣 𝗟𝗘𝗔𝗥𝗡𝗜𝗡𝗚 & 𝗗𝗔𝗧𝗔 𝗥𝗘𝗧𝗥𝗜𝗘𝗩𝗔𝗟](https://github.com/Dreamerol/AI-DATA-RETRIEVAL-ALGORITHMS) · Python, NumPy, Machine Learning, Data Retrieval
 
-- Implemented fundamental Machine Learning and Data Retrieval algorithms from scratch using Python and NumPy
-- Developed K-Means clustering, document vectorization, word embeddings, and document similarity techniques
-- Implemented Logistic Regression, Softmax classification, Cross-Entropy loss, and analytical gradient computation
-- Explored Markov Models, Trie-based data structures, and probabilistic text modeling
-- Applied vectorized numerical operations, mathematical optimization, and algorithmic experimentation
+- Implemented Machine Learning and Data Retrieval algorithms from scratch using Python and NumPy
+- Developed K-Means clustering, document vectorization, word embeddings, and similarity techniques
+- Implemented Logistic Regression, Softmax classification, Cross-Entropy loss, and gradient computation
+- Explored Markov Models, Trie structures, probabilistic text modeling, and numerical optimization
 
 
 ### 💰 [𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥 𝗠𝗟](https://github.com/Dreamerol/PROFIT-PREDICTOR-ML) · Python, Scikit-learn, Pandas, NumPy, Matplotlib
