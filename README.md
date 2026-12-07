@@ -239,7 +239,7 @@
 - Evaluated neuron firing behaviors using numerical simulation and Mean Squared Error (MSE)
 
 
-### ⚛️ [𝗔𝗜 𝗗𝗔𝗧𝗔 𝗥𝗘𝗧𝗥𝗜𝗘𝗩𝗔𝗟](https://github.com/Dreamerol/AI-DATA-RETRIEVAL-ALGORITHMS) · Python, NumPy, Machine Learning, Data Retrieval
+### ⚛️ [𝗗𝗘𝗘𝗣 𝗟𝗘𝗔𝗥𝗡𝗜𝗡𝗚 & 𝗗𝗔𝗧𝗔 𝗥𝗘𝗧𝗥𝗜𝗘𝗩𝗔𝗟](https://github.com/Dreamerol/AI-DATA-RETRIEVAL-ALGORITHMS) · Python, NumPy, Machine Learning, Data Retrieval
 
 - Implemented fundamental Machine Learning and Data Retrieval algorithms from scratch using Python and NumPy
 - Developed K-Means clustering, document vectorization, word embeddings, and document similarity techniques
