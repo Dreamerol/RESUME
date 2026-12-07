@@ -215,7 +215,7 @@
 - Developed a multi-camera system for depth estimation, 3D reconstruction, and real-time proximity detection
 - Implemented U-Net depth prediction, feature tracking, and Lucas–Kanade / Farneback optical flow
 - Applied camera calibration, 3D coordinate reconstruction, and Euclidean distance estimation
-- Implemented multithreaded camera processing and event synchronization using Python concurrency primitives
+- Implemented multithreaded camera processing and event synchronization using Python primitives
 
 
 ### 👁️ [𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡 𝗟𝗔𝗕](https://github.com/Dreamerol/COMPUTER-VISION-LAB) · Python, NumPy, SciPy, OpenCV, PyTorch
