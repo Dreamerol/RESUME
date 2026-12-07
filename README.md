@@ -253,19 +253,23 @@
 - Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
   
 
-### 🟣 [𝗦𝗣𝗜𝗞𝗜𝗡𝗚 𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗦](https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY) · Python, NumPy, Machine Learning, Differential Equations
-
-- Implemented Hodgkin–Huxley and Izhikevich neuron models to simulate neural dynamics and firing patterns
-- Developed spike encoding, decoding, and signal reconstruction using one-layer Spiking Neural Networks
-- Evaluated neuron firing behaviors using numerical simulation and Mean Squared Error (MSE)
-
-  
 ### 💰 [𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥 𝗠𝗟](https://github.com/Dreamerol/PROFIT-PREDICTOR-ML) · Python, Scikit-learn, Pandas, NumPy, Matplotlib
 - Built an end-to-end ML pipeline for profit forecasting and trend analysis
 - Conducted EDA, feature engineering, and preprocessing
 - Implemented regression, decision trees, and time series models
 
  
+
+### 🟣 [𝗦𝗣𝗜𝗞𝗜𝗡𝗚 𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗦](https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY) · Python, NumPy, Machine Learning, Differential Equations
+
+- Implemented Hodgkin–Huxley and Izhikevich neuron models to simulate neural dynamics and firing patterns
+- Developed spike encoding, decoding, and signal reconstruction using one-layer Spiking Neural Networks
+- Evaluated neuron firing behaviors using numerical simulation and Mean Squared Error (MSE)
+
+
+  
+
+
 ### 🟢 [𝗝𝗔𝗩𝗔 • 𝗖𝗟𝗢𝗝𝗨𝗥𝗘 • 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 𝗦𝗬𝗦𝗧𝗘𝗠𝗦 & 𝗔𝗣𝗜𝘀](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM) · Java, Clojure & API Integration
 
 - Designed backend integration system using API-driven architecture
