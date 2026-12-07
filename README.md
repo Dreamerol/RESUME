@@ -237,21 +237,6 @@
 * Explored 3D vision, camera geometry, attention mechanisms, and Vision Transformers
 
 
-### 🟣 [𝗦𝗣𝗜𝗞𝗜𝗡𝗚 𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗦](https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY) · Python, NumPy, Machine Learning, Differential Equations
-
-- Implemented Hodgkin–Huxley and Izhikevich neuron models to simulate neural dynamics and firing patterns
-- Developed spike encoding, decoding, and signal reconstruction using one-layer Spiking Neural Networks
-- Evaluated neuron firing behaviors using numerical simulation and Mean Squared Error (MSE)
-  
-  
-### 🌙 [𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API, JavaScript, HTML, CSS
-
-- Developed a Python application for automated GitHub fork management and synchronization
-- Implemented GitHub App authentication, repository discovery, and upstream synchronization workflows
-- Designed an interactive web dashboard and CLI for repository management and synchronization
-- Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
-
-  
 ### 🧪 [𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧](https://github.com/Dreamerol/PLACEBO-EFFECT-ML-DATA-ANALYSIS) · Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn
 
 - Analyzed a 118-patient trial (294 person-period records; placebo, pyridoxine, thiotepa)
@@ -259,7 +244,22 @@
 - Built and compared Random Forest, Logistic Regression, and Neural Network models, validated
   <br>with cross-validation and accuracy, precision, recall, and AUC.
 
+  
+### 🌙 [𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API, JavaScript, HTML, CSS
 
+- Developed a Python application for automated GitHub fork management and synchronization
+- Implemented GitHub App authentication, repository discovery, and upstream synchronization workflows
+- Designed an interactive web dashboard and CLI for repository management and synchronization
+- Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
+  
+
+### 🟣 [𝗦𝗣𝗜𝗞𝗜𝗡𝗚 𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗦](https://github.com/Dreamerol/SNN-NEURAL-ACTIVITY) · Python, NumPy, Machine Learning, Differential Equations
+
+- Implemented Hodgkin–Huxley and Izhikevich neuron models to simulate neural dynamics and firing patterns
+- Developed spike encoding, decoding, and signal reconstruction using one-layer Spiking Neural Networks
+- Evaluated neuron firing behaviors using numerical simulation and Mean Squared Error (MSE)
+
+  
 ### 💰 [𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥 𝗠𝗟](https://github.com/Dreamerol/PROFIT-PREDICTOR-ML) · Python, Scikit-learn, Pandas, NumPy, Matplotlib
 - Built an end-to-end ML pipeline for profit forecasting and trend analysis
 - Conducted EDA, feature engineering, and preprocessing
