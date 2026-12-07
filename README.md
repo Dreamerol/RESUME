@@ -230,7 +230,7 @@
 - Applied ML to dynamic system modeling (SIR model, ODE simulations)
 
 
-### 👁️ [𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡 𝗟𝗔𝗕](https://github.com/Dreamerol/COMPUTER-VISION) · Python, NumPy, SciPy, OpenCV, PyTorch
+### 👁️ [𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡 𝗟𝗔𝗕](https://github.com/Dreamerol/COMPUTER-VISION-LAB) · Python, NumPy, SciPy, OpenCV, PyTorch
 
 * Implemented image processing, Lucas–Kanade optical flow, segmentation, and motion tracking techniques
 * Developed CNN, U-Net, image classification, object detection, and depth estimation workflows
