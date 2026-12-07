@@ -237,7 +237,7 @@
 - Evaluated neuron firing behaviors using numerical simulation and Mean Squared Error (MSE)
 
 
-### 👁️ [𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡](https://github.com/Dreamerol/COMPUTER-VISION) · Python, NumPy, SciPy, OpenCV, PyTorch
+### 👁️ [𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡 𝗟𝗜𝗕𝗥𝗔𝗥𝗬](https://github.com/Dreamerol/COMPUTER-VISION) · Python, NumPy, SciPy, OpenCV, PyTorch
 
 * Implemented image processing, Lucas–Kanade optical flow, segmentation, and motion tracking techniques
 * Developed CNN, U-Net, image classification, object detection, and depth estimation workflows
