@@ -9,7 +9,7 @@
 <div align="center">
 
 <a href="https://dreamerol.github.io/MIHAELA-KOSEVA-AI/">
-
+-
   <img
     src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/Mihaela%20Koseva%20-%20RESUME.jpg"
     alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софийски университет) • Software Engineering • AI Engineer • Applied Machine Learning • Data Science • Software Engineer • Backend Engineer • REST APIs • Python • C++ • Java • SQL • Mihaela Koseva (Михаела Косева) • Sofia University (Софийски университет), Sofia"
@@ -253,7 +253,6 @@
 - 🟢 **[JAVA • CLOJURE BACKEND SYSTEMS & APIs](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM)** — API integration and distributed workflows
 - 📚 **[DJANGO WEB APP • BOOK CATALOG](https://github.com/Dreamerol/BOOK-CATALOG-APP-DJANGO)** — Full-stack web application with CRUD operations
 - 🚚 **[DELIVERY SQL LOGISTICS SYSTEM](https://github.com/Dreamerol/DELIVERY-DATA-SQL-SYSTEM)** — Relational database design, MySQL, and delivery tracking
-- 💰 **[PROFIT PREDICTOR ML](https://github.com/Dreamerol/PROFIT-PREDICTOR-ML)** — Profit forecasting, feature engineering, and predictive modeling
 - 🧑‍🎓 **[MOODLE LMS PLATFORM](https://github.com/Dreamerol/MOODLE-LMS-PLATFORM)** — C++17 academic management system using OOP
 - 🌙 **[DREAMEROL SYNC](https://github.com/Dreamerol/DREAMEROL-SYNC)** — Automated GitHub fork management and synchronization
 
