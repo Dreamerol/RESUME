@@ -246,6 +246,14 @@
 - Implemented Logistic Regression, Softmax classification, Cross-Entropy loss, and gradient computation
 - Explored Markov Models, Trie structures, probabilistic text modeling, and numerical optimization
 
+  
+### 🌙 [𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API, JavaScript, HTML, CSS
+
+- Developed a Python application for automated GitHub fork management and synchronization
+- Implemented GitHub App authentication, repository discovery, and upstream synchronization workflows
+- Designed an interactive web dashboard and CLI for repository management and synchronization
+- Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
+
  
 ### 🧪 [𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧](https://github.com/Dreamerol/PLACEBO-EFFECT-ML-DATA-ANALYSIS) · Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn
 
@@ -259,14 +267,6 @@
 - Built an end-to-end ML pipeline for profit forecasting and trend analysis
 - Conducted EDA, feature engineering, and preprocessing
 - Implemented regression, decision trees, and time series models
-
-  
-### 🌙 [𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API, JavaScript, HTML, CSS
-
-- Developed a Python application for automated GitHub fork management and synchronization
-- Implemented GitHub App authentication, repository discovery, and upstream synchronization workflows
-- Designed an interactive web dashboard and CLI for repository management and synchronization
-- Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
 
 
 ### 🟢 [𝗝𝗔𝗩𝗔 • 𝗖𝗟𝗢𝗝𝗨𝗥𝗘 • 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 𝗦𝗬𝗦𝗧𝗘𝗠𝗦 & 𝗔𝗣𝗜𝘀](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM) · Java, Clojure & API Integration
