@@ -278,7 +278,7 @@
 - Worked with event-driven and data synchronization workflows
   
 
-  ### 📚 [𝗗𝗝𝗔𝗡𝗚𝗢 𝗪𝗘𝗕 𝗔𝗣𝗣](https://github.com/Dreamerol/BOOK-CATALOG-APP-DJANGO) · Python, Django, SQLite, HTML, CSS, JavaScript
+### 📚 [𝗗𝗝𝗔𝗡𝗚𝗢 𝗪𝗘𝗕 𝗔𝗣𝗣](https://github.com/Dreamerol/BOOK-CATALOG-APP-DJANGO) · Python, Django, SQLite, HTML, CSS, JavaScript
 
 - Developed a full-stack Django web application for dynamic book catalog and library management
 - Implemented CRUD operations for creating, viewing, editing, and deleting book records
