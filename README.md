@@ -298,7 +298,7 @@
 
 - Developed a console-based academic management system using C++17
 - Implemented OOP architecture with inheritance, encapsulation, and polymorphism
-- - Built student, teacher, admin, and course management workflows with enrollment support
+- Built student, teacher, admin, and course management workflows with enrollment support
 - Applied STL, custom data structures, and interactive menu-driven operations
   
 
