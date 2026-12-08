@@ -294,7 +294,7 @@
 - Implemented sample datasets and delivery tracking queries
   
 
-### 🎓 [𝗠𝗢𝗢𝗗𝗟𝗘 𝗟𝗠𝗦 𝗣𝗟𝗔𝗧𝗙𝗢𝗥𝗠](https://github.com/Dreamerol/MOODLE-LMS-PLATFORM) · C++17, OOP, STL, Data Structures & Algorithms
+### 🧑‍🎓 [𝗠𝗢𝗢𝗗𝗟𝗘 𝗟𝗠𝗦 𝗣𝗟𝗔𝗧𝗙𝗢𝗥𝗠](https://github.com/Dreamerol/MOODLE-LMS-PLATFORM) · C++17, OOP, STL, Data Structures & Algorithms
 
 - Developed a console-based academic management system using C++17
 - Implemented OOP architecture with inheritance, encapsulation, and polymorphism
