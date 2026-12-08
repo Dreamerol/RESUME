@@ -205,9 +205,8 @@
 
 <br>
 
+## 🟢 [𝗙𝗘𝗔𝗧𝗨𝗥𝗘𝗗 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦](https://github.com/Dreamerol/AI-STUDIO)
 
-
-## 🟢 [𝗙𝗘𝗔𝗧𝗨𝗥𝗘𝗗 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦](https://github.com/Dreamerol/PORTFOLIO)
 
 
 ### 📹 [𝗠𝗨𝗟𝗧𝗜-𝗖𝗔𝗠𝗘𝗥𝗔 𝗦𝗬𝗦𝗧𝗘𝗠](https://github.com/Dreamerol/MULTI-CAMERA-SYSTEM) · Python, PyTorch, OpenCV, NumPy, Multithreading
@@ -259,64 +258,6 @@
 - 🧑‍🎓 **[MOODLE LMS PLATFORM](https://github.com/Dreamerol/MOODLE-LMS-PLATFORM)** — C++17 academic management system using OOP
 
 
-
-  
-  
-### 🌙 [𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API, JavaScript, HTML, CSS
-
-- Developed a Python application for automated GitHub fork management and synchronization
-- Implemented GitHub App authentication, repository discovery, and upstream synchronization workflows
-- Designed an interactive web dashboard and CLI for repository management and synchronization
-- Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
-
- 
-### 🧪 [𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧](https://github.com/Dreamerol/PLACEBO-EFFECT-ML-DATA-ANALYSIS) · Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn
-
-- Analyzed a 118-patient trial (294 person-period records; placebo, pyridoxine, thiotepa)
-  <br>with cleaning and EDA;recurrence rates 60.4%, 46.9%, and 47.4% respectively.
-- Built and compared Random Forest, Logistic Regression, and Neural Network models, validated
-  <br>with cross-validation and accuracy, precision, recall, and AUC.
-
-  
-### 💰 [𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥 𝗠𝗟](https://github.com/Dreamerol/PROFIT-PREDICTOR-ML) · Python, Scikit-learn, Pandas, NumPy, Matplotlib
-- Built an end-to-end ML pipeline for profit forecasting and trend analysis
-- Conducted EDA, feature engineering, and preprocessing
-- Implemented regression, decision trees, and time series models
-
-
-### 🟢 [𝗝𝗔𝗩𝗔 • 𝗖𝗟𝗢𝗝𝗨𝗥𝗘 • 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 𝗦𝗬𝗦𝗧𝗘𝗠𝗦 & 𝗔𝗣𝗜𝘀](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM) · Java, Clojure & API Integration
-
-- Designed backend integration system using API-driven architecture
-- Implemented modular service communication layer for distributed systems
-- Focused on scalable backend design and maintainable system structure
-- Worked with event-driven and data synchronization workflows
-  
-
-### 🚚 [𝗗𝗘𝗟𝗜𝗩𝗘𝗥𝗬 𝗗𝗔𝗧𝗔 𝗠𝗢𝗗𝗘𝗟 • 𝗦𝗤𝗟 𝗟𝗢𝗚𝗜𝗦𝗧𝗜𝗖𝗦 𝗦𝗬𝗦𝗧𝗘𝗠](https://github.com/Dreamerol/DELIVERY-DATA-SQL-SYSTEM) · SQL, MySQL, Relational Database Design
-
-- Designed a relational database for delivery and logistics management
-- Created normalized tables with primary keys, foreign keys, and constraints
-- Developed SQL queries using JOINs, filtering, sorting, and aggregations
-- Implemented sample datasets and delivery tracking queries
-
-
-### 📚 [𝗗𝗝𝗔𝗡𝗚𝗢 𝗪𝗘𝗕 𝗔𝗣𝗣](https://github.com/Dreamerol/BOOK-CATALOG-APP-DJANGO) · Python, Django, SQLite, HTML, CSS, JavaScript
-
-- Developed a full-stack Django web application for dynamic book catalog and library management
-- Implemented CRUD operations for creating, viewing, editing, and deleting book records
-- Designed database models, Django views, URL routing, and dynamic template rendering
-- Integrated SQLite, Django ORM, Django Admin, and responsive frontend interfaces
-
-  
-### 🧑‍🎓 [𝗠𝗢𝗢𝗗𝗟𝗘 𝗟𝗠𝗦 𝗣𝗟𝗔𝗧𝗙𝗢𝗥𝗠](https://github.com/Dreamerol/MOODLE-LMS-PLATFORM) · C++17, OOP, STL, Data Structures & Algorithms
-
-- Developed a console-based academic management system using C++17
-- Implemented OOP architecture with inheritance, encapsulation, and polymorphism
-- Built student, teacher, admin, and course management workflows with enrollment support
-- Applied STL, custom data structures, and interactive menu-driven operations
-
-
-  
 
 
 
