@@ -246,13 +246,6 @@
 - Implemented Logistic Regression, Softmax classification, Cross-Entropy loss, and gradient computation
 - Explored Markov Models, Trie structures, probabilistic text modeling, and numerical optimization
 
-
-### 💰 [𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥 𝗠𝗟](https://github.com/Dreamerol/PROFIT-PREDICTOR-ML) · Python, Scikit-learn, Pandas, NumPy, Matplotlib
-- Built an end-to-end ML pipeline for profit forecasting and trend analysis
-- Conducted EDA, feature engineering, and preprocessing
-- Implemented regression, decision trees, and time series models
-
-  
  
 ### 🧪 [𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧](https://github.com/Dreamerol/PLACEBO-EFFECT-ML-DATA-ANALYSIS) · Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn
 
@@ -268,7 +261,13 @@
 - Implemented GitHub App authentication, repository discovery, and upstream synchronization workflows
 - Designed an interactive web dashboard and CLI for repository management and synchronization
 - Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
+
   
+### 💰 [𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥 𝗠𝗟](https://github.com/Dreamerol/PROFIT-PREDICTOR-ML) · Python, Scikit-learn, Pandas, NumPy, Matplotlib
+- Built an end-to-end ML pipeline for profit forecasting and trend analysis
+- Conducted EDA, feature engineering, and preprocessing
+- Implemented regression, decision trees, and time series models
+
 
 ### 🟢 [𝗝𝗔𝗩𝗔 • 𝗖𝗟𝗢𝗝𝗨𝗥𝗘 • 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 𝗦𝗬𝗦𝗧𝗘𝗠𝗦 & 𝗔𝗣𝗜𝘀](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM) · Java, Clojure & API Integration
 
