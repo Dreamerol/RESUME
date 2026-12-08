@@ -254,6 +254,9 @@
 - Designed an interactive web dashboard and CLI for repository management and synchronization
 - Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
 
+
+### 💻 [𝗔𝗗𝗗𝗜𝗧𝗜𝗢𝗡𝗔𝗟 𝗗𝗔𝗧𝗔 & 𝗦𝗪𝗘 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦](https://github.com/Dreamerol/ADDITIONAL-DATA-SWE-PROJECTS)
+
  
 ### 🧪 [𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧](https://github.com/Dreamerol/PLACEBO-EFFECT-ML-DATA-ANALYSIS) · Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn
 
