@@ -251,7 +251,7 @@
 
 - 🌙 **[DREAMEROL SYNC](https://github.com/Dreamerol/DREAMEROL-SYNC)** — Automated GitHub fork management and synchronization
 - 🧪 **[PLACEBO EFFECT • ML DATA ANALYSIS](https://github.com/Dreamerol/PLACEBO-EFFECT-ML-DATA-ANALYSIS)** — Clinical trial data analysis, statistical exploration, and ML modeling
-- 🟢 **[JAVA • CLOJURE BACKEND SYSTEMS & APIs](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM)** — API integration and distributed backend workflows
+- 🟢 **[JAVA • CLOJURE BACKEND SYSTEMS & APIs](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM)** — API integration and distributed workflows
 - 📚 **[DJANGO WEB APP • BOOK CATALOG](https://github.com/Dreamerol/BOOK-CATALOG-APP-DJANGO)** — Full-stack web application with CRUD operations
 - 🚚 **[DELIVERY DATA MODEL • SQL LOGISTICS SYSTEM](https://github.com/Dreamerol/DELIVERY-DATA-SQL-SYSTEM)** — Relational database design, MySQL, and delivery tracking
 - 💰 **[PROFIT PREDICTOR ML](https://github.com/Dreamerol/PROFIT-PREDICTOR-ML)** — Profit forecasting, feature engineering, and predictive modeling
