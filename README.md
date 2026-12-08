@@ -255,18 +255,18 @@
   <br>with cross-validation and accuracy, precision, recall, and AUC.
 
   
+### 💰 [𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥 𝗠𝗟](https://github.com/Dreamerol/PROFIT-PREDICTOR-ML) · Python, Scikit-learn, Pandas, NumPy, Matplotlib
+- Built an end-to-end ML pipeline for profit forecasting and trend analysis
+- Conducted EDA, feature engineering, and preprocessing
+- Implemented regression, decision trees, and time series models
+
+  
 ### 🌙 [𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API, JavaScript, HTML, CSS
 
 - Developed a Python application for automated GitHub fork management and synchronization
 - Implemented GitHub App authentication, repository discovery, and upstream synchronization workflows
 - Designed an interactive web dashboard and CLI for repository management and synchronization
 - Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
-
-  
-### 💰 [𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥 𝗠𝗟](https://github.com/Dreamerol/PROFIT-PREDICTOR-ML) · Python, Scikit-learn, Pandas, NumPy, Matplotlib
-- Built an end-to-end ML pipeline for profit forecasting and trend analysis
-- Conducted EDA, feature engineering, and preprocessing
-- Implemented regression, decision trees, and time series models
 
 
 ### 🟢 [𝗝𝗔𝗩𝗔 • 𝗖𝗟𝗢𝗝𝗨𝗥𝗘 • 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 𝗦𝗬𝗦𝗧𝗘𝗠𝗦 & 𝗔𝗣𝗜𝘀](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM) · Java, Clojure & API Integration
@@ -284,14 +284,6 @@
 - Developed SQL queries using JOINs, filtering, sorting, and aggregations
 - Implemented sample datasets and delivery tracking queries
 
-  
-### 🧑‍🎓 [𝗠𝗢𝗢𝗗𝗟𝗘 𝗟𝗠𝗦 𝗣𝗟𝗔𝗧𝗙𝗢𝗥𝗠](https://github.com/Dreamerol/MOODLE-LMS-PLATFORM) · C++17, OOP, STL, Data Structures & Algorithms
-
-- Developed a console-based academic management system using C++17
-- Implemented OOP architecture with inheritance, encapsulation, and polymorphism
-- Built student, teacher, admin, and course management workflows with enrollment support
-- Applied STL, custom data structures, and interactive menu-driven operations
-
 
 ### 📚 [𝗗𝗝𝗔𝗡𝗚𝗢 𝗪𝗘𝗕 𝗔𝗣𝗣](https://github.com/Dreamerol/BOOK-CATALOG-APP-DJANGO) · Python, Django, SQLite, HTML, CSS, JavaScript
 
@@ -299,6 +291,14 @@
 - Implemented CRUD operations for creating, viewing, editing, and deleting book records
 - Designed database models, Django views, URL routing, and dynamic template rendering
 - Integrated SQLite, Django ORM, Django Admin, and responsive frontend interfaces
+
+  
+### 🧑‍🎓 [𝗠𝗢𝗢𝗗𝗟𝗘 𝗟𝗠𝗦 𝗣𝗟𝗔𝗧𝗙𝗢𝗥𝗠](https://github.com/Dreamerol/MOODLE-LMS-PLATFORM) · C++17, OOP, STL, Data Structures & Algorithms
+
+- Developed a console-based academic management system using C++17
+- Implemented OOP architecture with inheritance, encapsulation, and polymorphism
+- Built student, teacher, admin, and course management workflows with enrollment support
+- Applied STL, custom data structures, and interactive menu-driven operations
 
 
   
