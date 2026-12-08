@@ -246,6 +246,18 @@
 - Implemented Logistic Regression, Softmax classification, Cross-Entropy loss, and gradient computation
 - Explored Markov Models, Trie structures, probabilistic text modeling, and numerical optimization
 
+### 💻 [𝗔𝗗𝗗𝗜𝗧𝗜𝗢𝗡𝗔𝗟 𝗦𝗪𝗘 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦](https://github.com/Dreamerol/ADDITIONAL-SWE-PROJECTS)
+
+- 🚚 **[DELIVERY DATA MODEL • SQL LOGISTICS SYSTEM](https://github.com/Dreamerol/DELIVERY-DATA-SQL-SYSTEM)** — Relational database design, MySQL, and delivery tracking
+- 📚 **[DJANGO WEB APP • BOOK CATALOG](https://github.com/Dreamerol/BOOK-CATALOG-APP-DJANGO)** — Full-stack web application with CRUD operations
+- 🧑‍🎓 **[MOODLE LMS PLATFORM](https://github.com/Dreamerol/MOODLE-LMS-PLATFORM)** — C++17 academic management system using OOP
+- 🟢 **[JAVA • CLOJURE BACKEND SYSTEMS & APIs](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM)** — API integration and distributed backend workflows
+- 🌙 **[DREAMEROL SYNC](https://github.com/Dreamerol/DREAMEROL-SYNC)** — Automated GitHub fork management and synchronization
+- 🧪 **[PLACEBO EFFECT • ML DATA ANALYSIS](https://github.com/Dreamerol/PLACEBO-EFFECT-ML-DATA-ANALYSIS)** — Clinical trial data analysis, statistical exploration, and ML modeling
+- 💰 **[PROFIT PREDICTOR ML](https://github.com/Dreamerol/PROFIT-PREDICTOR-ML)** — Profit forecasting, feature engineering, and predictive modeling
+
+
+  
   
 ### 🌙 [𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖](https://github.com/Dreamerol/DREAMEROL-SYNC) · Python, GitHub API, JavaScript, HTML, CSS
 
@@ -253,9 +265,6 @@
 - Implemented GitHub App authentication, repository discovery, and upstream synchronization workflows
 - Designed an interactive web dashboard and CLI for repository management and synchronization
 - Built secure API integrations, dry-run previews, and automated testing with 506 passing tests
-
-
-### 💻 [𝗔𝗗𝗗𝗜𝗧𝗜𝗢𝗡𝗔𝗟 𝗗𝗔𝗧𝗔 & 𝗦𝗪𝗘 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦](https://github.com/Dreamerol/ADDITIONAL-DATA-SWE-PROJECTS)
 
  
 ### 🧪 [𝗣𝗟𝗔𝗖𝗘𝗕𝗢 𝗘𝗙𝗙𝗘𝗖𝗧](https://github.com/Dreamerol/PLACEBO-EFFECT-ML-DATA-ANALYSIS) · Pandas, NumPy, Scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn
