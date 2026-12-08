@@ -286,6 +286,14 @@
 - Integrated SQLite, Django ORM, Django Admin, and responsive frontend interfaces
 
 
+### 🚚 [𝗗𝗘𝗟𝗜𝗩𝗘𝗥𝗬 𝗗𝗔𝗧𝗔 𝗠𝗢𝗗𝗘𝗟 • 𝗦𝗤𝗟 𝗟𝗢𝗚𝗜𝗦𝗧𝗜𝗖𝗦 𝗦𝗬𝗦𝗧𝗘𝗠](https://github.com/Dreamerol/DELIVERY-DATA-SQL-SYSTEM) · SQL, MySQL, Relational Database Design
+
+- Designed a relational database for delivery and logistics management
+- Created normalized tables with primary keys, foreign keys, and constraints
+- Developed SQL queries using JOINs, filtering, sorting, and aggregations
+- Implemented sample datasets and delivery tracking queries
+  
+
 ### 🎓 [𝗠𝗢𝗢𝗗𝗟𝗘 𝗟𝗠𝗦 𝗣𝗟𝗔𝗧𝗙𝗢𝗥𝗠](https://github.com/Dreamerol/MOODLE-LMS-PLATFORM) · C++17, OOP, STL, Data Structures & Algorithms
 
 - Developed a console-based academic management system using C++17
