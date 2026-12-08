@@ -285,6 +285,13 @@
 - Designed database models, Django views, URL routing, and dynamic template rendering
 - Integrated SQLite, Django ORM, Django Admin, and responsive frontend interfaces
 
+
+### 🎓 [𝗠𝗢𝗢𝗗𝗟𝗘-𝗜𝗡𝗦𝗣𝗜𝗥𝗘𝗗 𝗣𝗟𝗔𝗧𝗙𝗢𝗥𝗠](https://github.com/Dreamerol/MOODLE-LMS-PLATFORM) · C++17, OOP, STL, Data Structures & Algorithms
+
+- Developed a console-based academic management system using C++17
+- Implemented OOP architecture with inheritance, encapsulation, and polymorphism
+- Built student, teacher, admin, and course management workflows
+- Applied STL, custom data structures, and interactive menu-driven operations
   
 
 <br>
