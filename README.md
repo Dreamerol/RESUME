@@ -276,12 +276,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 - Explored Markov Models, Trie structures, probabilistic text modeling, and numerical optimization
 
 
-### 💰 [𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥 𝗠𝗟](https://github.com/Dreamerol/PROFIT-PREDICTOR-ML) · Python, Scikit-learn, Pandas, NumPy, Matplotlib
-
-- Built an end-to-end machine learning pipeline for profit forecasting and trend analysis.
-- Conducted exploratory data analysis, feature engineering, and preprocessing.
-- Implemented regression, decision trees, and time-series models.
-
 
 ### 💻 [𝗔𝗗𝗗𝗜𝗧𝗜𝗢𝗡𝗔𝗟 𝗦𝗪𝗘 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦](https://github.com/Dreamerol/ADDITIONAL-SWE-PROJECTS)
 
