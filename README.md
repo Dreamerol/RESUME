@@ -436,7 +436,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 <h1>
 ⚛️  <a
-  href="https://github.com/Dreamerol/AI-DATA-RETRIEVAL-ALGORITHMS"
+  href="https://dreamerol.github.io/APPLIED-AI-ENGINEER/"
   title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia">𝗗𝗘𝗘𝗣 𝗟𝗘𝗔𝗥𝗡𝗜𝗡𝗚 & 𝗗𝗔𝗧𝗔 𝗥𝗘𝗧𝗥𝗜𝗘𝗩𝗔𝗟</h1>
 
 </div>
@@ -452,7 +452,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 <div align="center">
 
-<a href="https://github.com/Dreamerol/AI-DATA-RETRIEVAL-ALGORITHMS">
+<a href="https://dreamerol.github.io/APPLIED-AI-ENGINEER/">
   <img 
     src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MIHAELA%20KOSEVA-AI%20DATA%20RETRIEVAL.jpg"
     width="100%"
