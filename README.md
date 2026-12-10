@@ -372,7 +372,7 @@ Bachelor’s degree in Software Engineering | Oct 2024 – Present
 
 
 
-<br><br><br>
+<br><br>
 
 
 
@@ -424,7 +424,7 @@ Bachelor’s degree in Software Engineering | Oct 2024 – Present
 
 
 
-<br><br><br><br><br>
+<br><br><br><br>
 
 
 
@@ -500,7 +500,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 <div align="center">
 
-<a href="https://github.com/Dreamerol/AI-DATA-RETRIEVAL-ALGORITHMS">
+<a href="https://github.com/Dreamerol/AI-STUDIO/">
   <img 
     src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MIHAELA%20KOSEVA-AI%20DATA%20RETRIEVAL.jpg"
     width="100%"
