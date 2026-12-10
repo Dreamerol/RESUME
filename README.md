@@ -382,57 +382,6 @@ Bachelor’s degree in Software Engineering | Oct 2024 – Present
 
 
 
-<div align="center">
-
-<h1>
-👁️ <a href="https://github.com/Dreamerol/COMPUTER-VISION-LAB" target="_blank" style="text-decoration:none;">𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡 𝗟𝗔𝗕</a>
-</h1>
-
-
-</div>
-
-
-
-
-
-
-<br>
-
-
-
-
-
-
-
-<div align="center">
-
-<a href="https://github.com/Dreamerol/COMPUTER-VISION-LAB">
-  <img 
-    src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MIHAELA%20KOSEVA-COMPUTER%20VISION.png"
-    width="100%"
-    alt="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia "
-  />
-</a>
-
-</div>
-
-
-
-
-
-
-
-
-
-<br><br><br><br>
-
-
-
-
-
-
-
-
 <h2 align="center">⭐ Explore repos & star what you find interesting</h2>
 
 
