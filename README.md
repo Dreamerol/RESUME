@@ -203,7 +203,9 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 ## 💼 𝗣𝗥𝗢𝗙𝗘𝗦𝗦𝗜𝗢𝗡𝗔𝗟 𝗘𝗫𝗣𝗘𝗥𝗜𝗘𝗡𝗖𝗘
 
 
+
 <br>
+
 
 
 ⚛️ **Junior Computer Vision / AI Engineer** | MM Solutions, AI Team | Jul 2026 - Present
@@ -350,6 +352,9 @@ Bachelor’s degree in Software Engineering | Oct 2024 – Present
 
 
 </div>
+
+
+
 
 
 
