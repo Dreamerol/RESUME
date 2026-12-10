@@ -212,8 +212,7 @@
 
 
 
-
-## 🟢 [𝗙𝗘𝗔𝗧𝗨𝗥𝗘𝗗 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦](https://dreamerol.github.io/APPLIED-AI-ENGINEER)
+## 🟢 [𝗙𝗘𝗔𝗧𝗨𝗥𝗘𝗗 𝗔𝗜 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦](https://dreamerol.github.io/APPLIED-AI-ENGINEER)
 
 
 
