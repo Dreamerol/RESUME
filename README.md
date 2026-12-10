@@ -256,6 +256,8 @@
 
 ### 💻 [𝗔𝗗𝗗𝗜𝗧𝗜𝗢𝗡𝗔𝗟 𝗦𝗪𝗘 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦](https://github.com/Dreamerol/ADDITIONAL-SWE-PROJECTS)
 
+<br>
+
 - 🧪 **[PLACEBO EFFECT • DATA ANALYSIS](https://github.com/Dreamerol/PLACEBO-EFFECT-ML-DATA-ANALYSIS)** — Clinical trial data analysis, statistical exploration
 - 🟢 **[JAVA • CLOJURE BACKEND SYSTEMS & APIs](https://github.com/Dreamerol/JAVA-CLOJURE-API-SYSTEM)** — API integration and distributed workflows
 - 📚 **[DJANGO WEB APP • BOOK CATALOG](https://github.com/Dreamerol/BOOK-CATALOG-APP-DJANGO)** — Full-stack web application with CRUD operations
