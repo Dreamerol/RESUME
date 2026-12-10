@@ -186,7 +186,7 @@
 ⚛️ **Junior Computer Vision / AI Engineer** | MM Solutions, AI Team | Jul 2026 - Present
 
 - Implemented and evaluated computer-vision and deep-learning pipelines in PyTorch, covering optical flow, object detection, CNN architectures (including U-Net), and RNNs.
-- Trained and benchmarked denoising/depth models across multiple datasets and image samples; performed hyperparameter tuning and image-quality analysis (sharpness, brightness, contrast) to improve denoising performance.
+- Trained and benchmarked denoising/depth models across datasets; performed hyperparameter tuning and image-quality analysis to improve performance.
 - Built Python automation tooling for data retrieval, embedded-device control, test execution, log extraction, and result analysis, streamlining manual testing workflows.
 - Automated model-configuration updates via gain-based interpolation while preserving device parameters, and implemented model-weight averaging that was integrated into the internal evaluation system.
 - Developed a weight-comparison utility using Relative Error and Euclidean Distance to validate model updates.
