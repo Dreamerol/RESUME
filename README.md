@@ -175,12 +175,12 @@
 
 
 
+
+
 ## 💼 𝗣𝗥𝗢𝗙𝗘𝗦𝗦𝗜𝗢𝗡𝗔𝗟 𝗘𝗫𝗣𝗘𝗥𝗜𝗘𝗡𝗖𝗘
 
 
-
 <br>
-
 
 
 ⚛️ **Junior Computer Vision / AI Engineer** | MM Solutions, AI Team | Jul 2026 - Present
@@ -189,13 +189,11 @@
 - Trained and benchmarked denoising and depth models across datasets; performed hyperparameter tuning and image-quality analysis (sharpness, brightness, contrast).
 - Developed Python automation tools for data retrieval, embedded-device control, test execution, log extraction, and result analysis, reducing manual testing effort.
 - Automated model-configuration updates through gain-based interpolation while preserving device parameters, and integrated model-weight averaging into the internal evaluation system.
-- Developed a model-weight comparison utility using Relative Error and Euclidean Distance to validate model updates.
+- Developed a model-weight comparison utility using Relative Error and Euclidean Distance to validate updates.
 - Analyzed RGB, White Balance (WB), and DP statistics on embedded AI platforms, including Qualcomm-based devices and Rubik Pi.
   
 
  <br>
-
-
 
 
 💻 **Junior Software Engineer** | ZigiWave, Sofia, Core Algorithms & System Integration Team | Sep 2025 - Feb 2026
@@ -211,6 +209,9 @@
 
 
 <br>
+
+
+
 
 ## 🟢 [𝗙𝗘𝗔𝗧𝗨𝗥𝗘𝗗 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦](https://dreamerol.github.io/APPLIED-AI-ENGINEER)
 
