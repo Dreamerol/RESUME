@@ -169,17 +169,6 @@
 ## 📝 𝗦𝗨𝗠𝗠𝗔𝗥𝗬
 
 
-
-<div align="left">
-
-
-
-
-
-
-## 📝 𝗦𝗨𝗠𝗠𝗔𝗥𝗬
-
-
 <b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • SMG (СМГ).
 AI / Machine Learning Engineer · <a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol">GitScore GitHub Leaderboard — Globally #2 (S+, 930/1000, Dec 2026)</a> · <a href="https://www.linkedin.com/feed/update/urn:li:activity:7476645990087774208/">Paysafe Academic Scholarship Recipient (2026)</a> · FMI Mathematics Competition Laureate — Exam-free Admission (2024)<br><br>
 
