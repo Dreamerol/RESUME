@@ -327,7 +327,7 @@ Bachelor’s degree in Software Engineering | Oct 2024 – Present
 
 ## 🏆 𝗔𝗪𝗔𝗥𝗗𝗦 & 𝗛𝗢𝗡𝗢𝗥𝗦
 
-- 🌟 **Paysafe Academic Scholarship** — <a href="https://www.linkedin.com/feed/update/urn:li:activity:7476645990087774208/">Award Recipient Recipient (2026)</a>
+- 🌟 **Paysafe Academic Scholarship** — <a href="https://www.linkedin.com/feed/update/urn:li:activity:7476645990087774208/">Award Recipient (2026)</a>
 - 🥇 **FMI National Mathematics Competition** — Laureate: Exam-free admission to FMI (2024)
 - 🏅 **[GitScore GitHub Global Leaderboard](https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol) – Ranked #2 globally on 08.Dec.2026 (S+, 930/1000)**
 
