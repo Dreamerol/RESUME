@@ -340,7 +340,6 @@ Bachelor’s degree in Software Engineering | Oct 2024 – Present
 
 
 
-
 <br>
 
 
@@ -348,7 +347,9 @@ Bachelor’s degree in Software Engineering | Oct 2024 – Present
 
 
 
+
 <h2 align="center">⭐ Explore repos & star what you find interesting</h2>
+
 
 
 
@@ -386,15 +387,17 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
-
 <div align="center">
 
 <h1>
 ⚛️  <a
-  href="https://github.com/Dreamerol/PORTFOLIO/"
-  title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia">𝗦𝗪𝗘 𝗣𝗢𝗥𝗧𝗙𝗢𝗟𝗜𝗢 - 𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔</h1>
+  href="https://github.com/Dreamerol/AI-STUDIO/"
+  title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia">𝗔𝗜 𝗦𝗧𝗨𝗗𝗜𝗢 - 𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔</h1>
 
 </div>
+
+
+
 
 
 
@@ -404,7 +407,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 <div align="center">
 
-<a href="https://github.com/Dreamerol/PORTFOLIO/">
+<a href="https://github.com/Dreamerol/AI-STUDIO/">
   <img 
     src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MIHAELA%20KOSEVA%20CS%20dolen3.jpg"
     width="100%"
@@ -419,11 +422,12 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
-
-
-
-
 <br><br><br>
+
+
+
+
+
 
 
 
