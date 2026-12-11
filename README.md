@@ -169,8 +169,6 @@
 ## 📝 𝗦𝗨𝗠𝗠𝗔𝗥𝗬
 
 
-<b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • SMG (СМГ).
-AI / Machine Learning Engineer · <a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol">GitScore GitHub Leaderboard — Globally #2 (S+, 930/1000, Dec 2026)</a> · <a href="https://www.linkedin.com/feed/update/urn:li:activity:7476645990087774208/">Paysafe Academic Scholarship Recipient (2026)</a> · FMI Mathematics Competition Laureate — Exam-free Admission (2024)<br><br>
 
 **𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔 (МИХАЕЛА КОСЕВА) is an Applied AI / Machine Learning engineer (BSc Software Engineering, Sofia University) with hands-on experience in deep learning and computer vision: building neural networks from scratch, training and evaluating CNN/RNN models in PyTorch, and implementing classical and modern CV pipelines (optical flow, U-Net depth estimation, Vision Transformers). AI/deep-learning experience at MM Solutions; Paysafe Academic Scholarship recipient and FMI mathematics olympiad laureate. Focused on Applied Machine Learning, Data Science, neural networks, predictive analytics, statistical modeling, Data Systems & APIs, and data-driven engineering for real-world applications.**
 
