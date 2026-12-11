@@ -168,6 +168,33 @@
 
 ## 📝 𝗦𝗨𝗠𝗠𝗔𝗥𝗬
 
+
+
+
+
+<div align="center">
+
+
+<h2>
+<b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • SMG (СМГ).
+AI / Machine Learning Engineer · <a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol">GitScore GitHub Leaderboard — Globally #2 (S+, 930/1000, Dec 2026)</a> · <a href="https://www.linkedin.com/feed/update/urn:li:activity:7476645990087774208/">Paysafe Academic Scholarship Recipient (2026)</a> · FMI Mathematics Competition Laureate — Exam-free Admission (2024)<br><br>
+
+Applied AI Engineer with industry experience in <strong>Computer Vision and Deep Learning</strong>, developing, training, evaluating, and optimizing neural network architectures using <strong>PyTorch</strong>. Hands-on experience with CNNs, RNNs, object detection, optical flow, image denoising, and depth estimation across diverse datasets and embedded AI platforms. Strong foundations in mathematics, algorithms, statistical modeling, and data science.<br><br>
+
+Strong software engineering background in <strong>Python, Java, Clojure, REST APIs, distributed systems, and backend development</strong>. Experienced in algorithm design, functional programming, data processing, and automation, with practical work involving <strong>AI workflows, data pipelines, feature engineering, and production-oriented software components</strong>. Focused on building scalable and maintainable systems through sound engineering principles.<br><br>
+
+Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Systems Engineering, combining mathematical foundations, machine learning algorithms, and software engineering to develop intelligent, reliable and production-oriented AI systems.
+</h2>
+
+</div>
+
+
+
+
+
+
+
+
 **𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔 (МИХАЕЛА КОСЕВА) is an Applied AI / Machine Learning engineer (BSc Software Engineering, Sofia University) with hands-on experience in deep learning and computer vision: building neural networks from scratch, training and evaluating CNN/RNN models in PyTorch, and implementing classical and modern CV pipelines (optical flow, U-Net depth estimation, Vision Transformers). AI/deep-learning experience at MM Solutions; Paysafe Academic Scholarship recipient and FMI mathematics olympiad laureate. Focused on Applied Machine Learning, Data Science, neural networks, predictive analytics, statistical modeling, Data Systems & APIs, and data-driven engineering for real-world applications.**
 
 
