@@ -371,6 +371,10 @@ Bachelor’s degree in Software Engineering | Oct 2024 – Present
 
 
 
+
+
+
+
 <h2 align="center">⭐ Explore repos & star favorites</h2>
 
 
@@ -388,10 +392,12 @@ Mihaela Koseva (Михаела Косева) • Sofia University (Софийс�
 
 <p style="font-size:10px; opacity:0.7;">
 🔗 GitHub:
-<a href="https://github.com/Dreamerol" aria-label="Mihaela Koseva (Михаела Косева) • Sofia University (Софийски Университет) • SMG (СМГ) • Sofia • AI Engineer • Applied AI • Applied Machine Learning • Software Engineer • LLMs (Large Language Models) • RAG (Retrieval-Augmented Generation) • NLP (Natural Language Processing) • Information Retrieval • Vector Embeddings • Semantic Search • Deep Learning • Neural Networks • Model Optimization • Computer Vision • Image Processing • OpenCV • Object Detection • Data Science • Python • C++ • Java • SQL • PyTorch • TensorFlow • Scikit-learn • Pandas • NumPy • ETL • Data Modeling • Data Systems & APIs • MLOps • Git • GitHub: Dreamerol • github.com/Dreamerol">Dreamerol • Mihaela Koseva (Михаела Косева) • Applied AI Engineer • Data & Computer Vision Engineer</a>
+<a href="https://github.com/Dreamerol" aria-label="Mihaela Koseva (Михаела Косева) • Sofia University (Софийски Университет) • SMG (СМГ) • Sofia • AI Engineer • Applied AI • Applied Machine Learning • Software Engineer • LLMs (Large Language Models) • RAG (Retrieval-Augmented Generation) • NLP (Natural Language Processing) • Information Retrieval • Vector Embeddings • Semantic Search • Deep Learning • Neural Networks • Model Optimization • Computer Vision • Image Processing • OpenCV • Object Detection • Data Science • Python • C++ • Java • SQL • PyTorch • TensorFlow • Scikit-learn • Pandas • NumPy • ETL • Data Modeling • Data Systems & APIs • MLOps • Git • GitHub: Dreamerol • github.com/Dreamerol">Dreamerol • Mihaela Koseva (Михаела Косева) • Applied AI Engineer • Data & Computer Vision</a>
 </p>
 
 </div>
+
+
 
 
 
