@@ -149,7 +149,7 @@
 
 <div align="center">
 
-  <h1>∫ Data → Systems</h1>
+  <h2>∫ Data → Systems</h2>
 
 </div>
 
