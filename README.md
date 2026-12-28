@@ -344,7 +344,7 @@ Bachelor’s degree in Software Engineering | Oct 2024 – Present
 ## 🏆 𝗔𝗪𝗔𝗥𝗗𝗦 & 𝗛𝗢𝗡𝗢𝗥𝗦
 
 
-- 🥇 <a href="https://github.com/Dreamerol/RESUME/blob/main/FMI-Math-Competition-2024.jpg"><strong>FMI National Math Competition - 6.00/6.00 (2024)</strong></a>
+- 🥇 <a href="https://github.com/Dreamerol/RESUME/blob/main/FMI-Math-Competition-2024.jpg"><strong>FMI National Math Competition Laureate - 6.00/6.00 (2024)</strong></a>
 
 - 🌟 <a href="https://www.linkedin.com/feed/update/urn:li:activity:7476645990087774208/"><strong>Paysafe Academic Scholarship — Award Recipient (2026)</strong></a>
 
