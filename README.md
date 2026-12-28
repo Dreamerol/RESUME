@@ -335,7 +335,7 @@ Bachelor’s degree in Software Engineering | Oct 2024 – Present
 - 🐍 <a href="https://softuni.bg/certificates/details/153173/35fa29b0"><strong>Python WEB - September 2022</strong></a>
 - 🐍 <a href="https://github.com/Dreamerol/RESUME/blob/main/Python-Web-Framework-Europass.jpg"><strong>Python Web Framework - January 2023</strong></a>
 - 🧮 <a href="https://softuni.bg/certificates/details/172052/fdbb103e"><strong>Mathematical Concepts for Developers, SoftUni - 2023</strong></a>
-- 📊 **Data Science** — SoftUni
+- 📊 <a href="https://github.com/Dreamerol/RESUME/blob/main/Data-Science-SoftUni-2024.jpg"><strong>Data Science Course, SoftUni - June 2024</strong></a>
   
 
 <br>
