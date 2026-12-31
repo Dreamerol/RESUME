@@ -329,13 +329,19 @@ Bachelor’s degree in Software Engineering | Oct 2024 – Present
 
 ## 🏅 𝗖𝗘𝗥𝗧𝗜𝗙𝗜𝗖𝗔𝗧𝗜𝗢𝗡𝗦 & 𝗖𝗢𝗨𝗥𝗦𝗘𝗦
 
-- 🐍 <a href="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/Programming-Fundamentals-SoftUni-2022.jpg"><strong>Programming Fundamentals with Python - January 2022</strong></a>
-- 🐍 <a href="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/Python-Advanced-SoftUni-2022.jpg"><strong>Python Advanced - May 2022</strong></a>
-- 🐍 <a href="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/Python-OOP-SoftUni-2022.jpg"><strong>Python OOP - June 2022</strong></a>
-- 🐍 <a href="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/Python-Web-Basics-SoftUni-2022.jpg"><strong>Python WEB - September 2022</strong></a>
-- 🐍 <a href="https://raw.githubusercontent.com/Dreamerol/RESUME/main/Python-Web-Framework-Europass.jpg"><strong>Python Web Framework - January 2023</strong></a>
-- 🧮 <a href="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/Math-Concepts-SoftUni-2023.jpg"><strong>Mathematical Concepts for Developers, SoftUni - 2023</strong></a>
-- 📊 <a href="https://github.com/Dreamerol/RESUME/blob/main/Data-Science-SoftUni-2024.jpg"><strong>Data Science Course, SoftUni - June 2024</strong></a>
+<a href="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/Programming-Fundamentals-SoftUni-2022.jpg">Programming Fundamentals - Jan 2022</a>
+
+<a href="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/Python-Advanced-SoftUni-2022.jpg">Python Advanced, SoftUni - May 2022</a>
+
+<a href="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/Python-OOP-SoftUni-2022.jpg">Python OOP, SoftUni - Jun 2022</a>
+
+<a href="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/Python-Web-Basics-SoftUni-2022.jpg">Python Web Basics, SoftUni - Sep 2022</a>
+
+<a href="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/Python-Web-Framework-Europass.jpg">Python Web Framework - Jan 2023</a>
+
+<a href="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/Math-Concepts-SoftUni-2023.jpg">Mathematical Concepts for Developers - 2023</a>
+
+<a href="https://github.com/Dreamerol/RESUME/blob/main/Data-Science-SoftUni-2024.jpg">Data Science Course, SoftUni - Jun 2024</a>
   
 
 <br>
