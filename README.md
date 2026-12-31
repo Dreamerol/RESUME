@@ -333,7 +333,7 @@ Bachelor’s degree in Software Engineering | Oct 2024 – Present
 - 🐍 <a href="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/Python-Advanced-SoftUni-2022.jpg"><strong>Python Advanced - May 2022</strong></a>
 - 🐍 <a href="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/Python-OOP-SoftUni-2022.jpg"><strong>Python OOP - June 2022</strong></a>
 - 🐍 <a href="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/Python-Web-Basics-SoftUni-2022.jpg"><strong>Python WEB - September 2022</strong></a>
-- 🐍 <a href="https://github.com/Dreamerol/RESUME/blob/main/Python-Web-Framework-Europass.jpg"><strong>Python Web Framework - January 2023</strong></a>
+- 🐍 <a href="https://raw.githubusercontent.com/Dreamerol/RESUME/main/Python-Web-Framework-Europass.jpg"><strong>Python Web Framework - January 2023</strong></a>
 - 🧮 <a href="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/Math-Concepts-SoftUni-2023.jpg"><strong>Mathematical Concepts for Developers, SoftUni - 2023</strong></a>
 - 📊 <a href="https://github.com/Dreamerol/RESUME/blob/main/Data-Science-SoftUni-2024.jpg"><strong>Data Science Course, SoftUni - June 2024</strong></a>
   
